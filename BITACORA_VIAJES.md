@@ -2261,3 +2261,15 @@ DETALLE DE LAS MEJORAS APLICADAS:
   1. *Opción Vuelo Matinal / Mediodía (Pisa o Florencia a Madrid)*: Salida 10:30h - 12:30h -> Llegada Barajas 13:00h - 15:00h -> En casa en Alcalá a las 15:30h - 16:00h. Reubicación de la visita a la Torre de Pisa al Lunes 4 de Enero por la tarde (50 min en tren desde Florencia), lo que además mejora la luz fotográfica y elimina el estrés del día de vuelo.
   2. *Opción Vuelo Bolonia (BLQ) a Madrid*: A 35 min en Frecciarossa desde Florencia SMN + 7 min monorraíl Marconi Express. Vuelos matinales directos de Ryanair/Iberia llegando a Barajas a las 14:00h.
   3. *Opción Regreso Lunes 4 Ene por la noche*: 3 días completos intensos (2 al 4 Ene), durmiendo el 4 en Alcalá y dejando el Martes 5 de Enero 100% libre para la Cabalgata.
+
+### [2026-11-29 22:35] - CANTABRIA (5–8 DIC 2026) - REGISTRO DE GASTO REAL PAGADO DE ALOJAMIENTO (141,30 €) Y BALANCE POR PAREJAS
+- **Cargo Verificado en Extracto de Tarjeta de Adrián**:
+  * **Fecha / Hora**: `06/11/2026` a las `19:56 h` (`Fecha valor: 06/11/2026`).
+  * **Comercio TPV**: `Apartamentos Cantabria\isla\es` — Anticipo / 1ª noche de reserva del alojamiento oficial **«Casa de Postas»** (San Mamés de Meruelo, junto a Isla/Arnuero).
+  * **Importe Pagado**: **`141,30 €`** (abonado por **Adrián — Pareja 1**).
+  * *(Aclaración previa verificada: otro apunte bancario de `-235,70 €` del `23/11/2026` en `Tarj.visa ****4820` correspondía a Mutua Madrileña por el seguro del coche, ajeno al viaje).*
+- **Impacto en el Presupuesto y Reparto entre Parejas (5 Pax / 2 Parejas)**:
+  * **Ya pagado por adelantado**: **`141,30 €`** (`70,65 €` por pareja -> **Pareja 2 debe `70,65 €` a Pareja 1 / Adrián**).
+  * **Pendiente de pago del alojamiento al check-in**: **`239,70 €`** sobre tarifa oficial 5 plazas Genius (`381,00 €`), o **`224,70 €`** sobre tarifa 4 adultos + colecho (`366,00 €`).
+  * **Actualización en Portal (`index.html`)**: Incorporado distintivo de pago en `#pinned-card-casa-postas`, filas de *Ya Pagado (-141,30 €)* y *Pendiente Estimado Restante* en la tabla de presupuesto de Cantabria, panel `#ct-paid-expenses-panel` de registro de pagos y cálculo reactivo en `updateCtActivityCalc()`.
+

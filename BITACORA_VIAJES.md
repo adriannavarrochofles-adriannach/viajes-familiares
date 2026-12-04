@@ -2273,3 +2273,18 @@ DETALLE DE LAS MEJORAS APLICADAS:
   * **Pendiente de pago del alojamiento al check-in**: **`239,70 €`** sobre tarifa oficial 5 plazas Genius (`381,00 €`), o **`224,70 €`** sobre tarifa 4 adultos + colecho (`366,00 €`).
   * **Actualización en Portal (`index.html`)**: Incorporado distintivo de pago en `#pinned-card-casa-postas`, filas de *Ya Pagado (-141,30 €)* y *Pendiente Estimado Restante* en la tabla de presupuesto de Cantabria, panel `#ct-paid-expenses-panel` de registro de pagos y cálculo reactivo en `updateCtActivityCalc()`.
 
+
+### [2026-12-04 22:45] - CANTABRIA (5–8 DIC 2026) - CANCELACIÓN DEL BALNEARIO DE SOLARES Y REORGANIZACIÓN DE DÍA 2 (BILBAO 6H) Y DÍA 3 (SANTOÑA + LAREDO + SANTANDER)
+- **Cambio Solicitado por Adrián**: Se descarta finalmente el **Balneario de Solares** (Lunes 7 Dic 09:00h), ahorrando **~138–184 €** al grupo de 5 pax (~70–92 € por pareja).
+- **Reorganización Aprobada (Variante 1)**:
+  * **Día 2 · Domingo 6 Dic (Bilbao 6h a tope + Castro-Urdiales + Noja · ~155 km)**:
+    - Salida directa de Casa de Postas (Meruelo) a las **09:00h** por A-8 (0 € peajes) ➔ llegada a **Bilbao a las 10:00h** (**+2h 15m extra** respecto al plan previo).
+    - Desayuno + Casco Viejo (10:00–12:00h) ➔ Tranvía al Guggenheim + **Funicular de Artxanda** (6 € i/v ad., **Marco <6 años gratis**, 12:00–13:45h) ➔ Pintxos en C/ Diputación (13:45–15:15h) ➔ Parque de Doña Casilda (15:15–16:15h) ➔ Castro-Urdiales al atardecer (16:50–18:30h) ➔ Aldea Navideña y cena en Noja o en casa (19:10–20:00h).
+  * **Día 3 · Lunes 7 Dic (Santoña + Laredo + Santander + Liérganes · ~120 km)**:
+    - **08:45h** Salida a **Santoña** (15 min) ➔ **09:00–10:00h** Desayuno en *La Cañuta* (abre 08:30h), paseo marítimo, Fuerte de San Martín y compra de anchoas en obrador.
+    - **10:15–10:55h** **Laredo** (15 min bordeando la ría): Túnel de La Atalaya y Puebla Vieja.
+    - **11:00–11:45h** A-8 directa a **Santander (Península de La Magdalena)**: llegada perfecta para ver comer a **pingüinos (12:00h)** y **focas (12:15h)** gratis + Sardinero.
+    - **13:45–15:15h** Comida en Barrio Pesquero (*Los Peñucas* / *La Nueva Gaviota*).
+    - **15:30–17:00h** **Funicular del Río de la Pila (0 €)** + paseo Bahía y Centro Botín.
+    - **17:00–19:00h** Navidad en Santander Centro ➔ **19:25–20:30h** Liérganes iluminado + chocolate con churros ➔ **20:50h** Cena en Casa de Postas.
+- **Actualización Técnica**: Desmarcado `#chk-ct-solares` en `index.html`, actualizados timeline, desglose de km, módulo de comidas, tabla de presupuesto, alerta de reservas, `CANTABRIA_MAP_DATA`, `shareWhatsApp`, planificador Outlook (`v6`) y metadatos de `cantabria.html`.

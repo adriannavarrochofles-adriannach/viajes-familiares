@@ -4861,6 +4861,388 @@
       border: 1px dashed #CBD5E1;
     }
 
+    /* =========================================================================
+       PLANIFICADOR INTERACTIVO EN RUTA (VIAJE ACEPTADO · CANTABRIA 5-8 DIC)
+       ========================================================================= */
+    .live-route-card {
+      background: #FFFFFF;
+      border: 2px solid #059669;
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 26px;
+      box-shadow: 0 10px 28px rgba(5, 150, 105, 0.14);
+    }
+    .live-route-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .live-route-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 5px;
+    }
+    .live-route-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #059669;
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    .live-route-badge-sub {
+      background: #ECFDF5;
+      color: #047857;
+      border: 1px solid #A7F3D0;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .live-route-title {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: #0F172A;
+      line-height: 1.25;
+    }
+    .live-route-sub {
+      margin: 3px 0 0 0;
+      font-size: 0.84rem;
+      color: #475569;
+    }
+    .live-route-progress-wrap {
+      min-width: 190px;
+      flex-shrink: 0;
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 8px 12px;
+    }
+    .live-route-progress-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #0F172A;
+      margin-bottom: 6px;
+    }
+    .live-route-progress-bar {
+      width: 100%;
+      height: 8px;
+      background: #E2E8F0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .live-route-progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #10B981, #059669);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+    .live-next-box {
+      background: linear-gradient(135deg, #064E3B 0%, #0F172A 100%);
+      color: #FFFFFF;
+      border-radius: 14px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      border: 1.5px solid #10B981;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .live-next-box.all-done {
+      background: linear-gradient(135deg, #047857 0%, #065F46 100%);
+    }
+    .live-next-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #6EE7B7;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+    .live-next-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin: 0 0 4px 0;
+    }
+    .live-next-note {
+      font-size: 0.82rem;
+      color: #CBD5E1;
+      margin: 0;
+      line-height: 1.4;
+    }
+    .live-next-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .btn-live-primary {
+      background: #10B981;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-size: 0.83rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      box-shadow: 0 3px 10px rgba(16, 185, 129, 0.35);
+    }
+    .btn-live-primary:hover { background: #059669; }
+    .btn-live-maps {
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+    }
+    .btn-live-maps:hover { background: rgba(255, 255, 255, 0.24); }
+    .live-day-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .live-day-tab {
+      background: #F8FAFC;
+      border: 1.5px solid #E2E8F0;
+      border-radius: 11px;
+      padding: 8px 8px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+    .live-day-tab.active {
+      background: #ECFDF5;
+      border-color: #059669;
+      box-shadow: 0 2px 8px rgba(5, 150, 105, 0.16);
+    }
+    .live-day-tab.day-complete {
+      border-color: #10B981;
+    }
+    .live-day-tab-title {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #0F172A;
+    }
+    .live-day-tab-sub {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: #64748B;
+    }
+    .live-day-tab.active .live-day-tab-title { color: #065F46; }
+    .live-day-tab.active .live-day-tab-sub { color: #059669; }
+    .live-day-summary-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: #F8FAFC;
+      border-radius: 10px;
+      padding: 8px 12px;
+      margin-bottom: 10px;
+      font-size: 0.81rem;
+      color: #334155;
+      border: 1px solid #E2E8F0;
+    }
+    .live-stops-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .live-stop-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1.5px solid #E2E8F0;
+      background: #FFFFFF;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .live-stop-row:hover {
+      border-color: #94A3B8;
+    }
+    .live-stop-row.is-next {
+      border: 2px solid #059669;
+      background: linear-gradient(135deg, #ECFDF5 0%, #FFFFFF 70%);
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.12);
+    }
+    .live-stop-row.is-done {
+      background: #F0FDF4;
+      border-color: #BBF7D0;
+      opacity: 0.82;
+    }
+    .live-stop-check {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      margin-top: 2px;
+      accent-color: #059669;
+      cursor: pointer;
+    }
+    .live-stop-body {
+      flex: 1;
+      min-width: 0;
+    }
+    .live-stop-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 3px;
+    }
+    .live-stop-time {
+      background: #0F172A;
+      color: #FFFFFF;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .live-stop-row.is-next .live-stop-time {
+      background: #059669;
+    }
+    .live-stop-row.is-done .live-stop-time {
+      background: #64748B;
+    }
+    .live-stop-status-pill {
+      font-size: 0.69rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+    .pill-next { background: #D1FAE5; color: #065F46; }
+    .pill-done { background: #DCFCE7; color: #166534; }
+    .pill-todo { background: #F1F5F9; color: #64748B; }
+    .live-stop-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: #0F172A;
+      line-height: 1.3;
+    }
+    .live-stop-row.is-done .live-stop-title {
+      text-decoration: line-through;
+      color: #475569;
+    }
+    .live-stop-detail {
+      font-size: 0.8rem;
+      color: #475569;
+      margin-top: 3px;
+      line-height: 1.4;
+    }
+    .live-stop-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 7px;
+    }
+    .live-mini-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 7px;
+      text-decoration: none;
+      border: 1px solid #CBD5E1;
+      background: #F8FAFC;
+      color: #0F172A;
+    }
+    .live-mini-link:hover {
+      background: #E2E8F0;
+    }
+    .live-mini-link.maps-link {
+      background: #EFF6FF;
+      border-color: #BFDBFE;
+      color: #1D4ED8;
+    }
+    .live-mini-link.tel-link {
+      background: #FEF3C7;
+      border-color: #FDE68A;
+      color: #92400E;
+    }
+    .live-route-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed #CBD5E1;
+    }
+    .live-footer-btn {
+      background: #F8FAFC;
+      border: 1px solid #CBD5E1;
+      color: #334155;
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .live-footer-btn.active {
+      background: #ECFDF5;
+      border-color: #059669;
+      color: #065F46;
+    }
+    .live-footer-btn-cta {
+      background: #059669;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 9px;
+      padding: 8px 14px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    @media (max-width: 640px) {
+      .live-route-card { padding: 14px 13px; }
+      .live-route-title { font-size: 1.08rem; }
+      .live-day-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .live-next-actions { width: 100%; }
+      .btn-live-primary, .btn-live-maps { flex: 1; justify-content: center; }
+    }
+
   </style>
 </head>
 <body>
@@ -5074,6 +5456,8 @@
 <p class="sub">Navega desde el menú superior entre cada viaje para ver la programación al minuto, fotos reales, alojamientos contrastados y rutas con kilómetros.</p>
 </section>
 <div class="container">
+<!-- PLANIFICADOR INTERACTIVO EN RUTA · VIAJE ACEPTADO (CANTABRIA 5–8 DIC 2026) -->
+<section id="live-route-planner-overview"></section>
 <!-- SUPER BANNER DESTACADO: CALENDARIO ANUAL & RADAR DE AHORRO -->
 <div class="overview-calendar-banner" onclick="switchTab('calendario')" onmouseout="this.style.transform='scale(1)'" onmouseover="this.style.transform='scale(1.01)'" style="background: linear-gradient(135deg, #064E3B 0%, #0F172A 100%); border: 2px solid #10B981; border-radius: 16px; padding: 22px 24px; margin-bottom: 30px; box-shadow: 0 10px 25px rgba(16,185,129,0.25); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; cursor: pointer; transition: transform 0.2s;">
 <div style="display: flex; align-items: center; gap: 16px;">
@@ -5109,6 +5493,27 @@
         </div>
 </div>
 <div class="overview-grid">
+<!-- CARD: CANTABRIA & BILBAO (VIAJE ACEPTADO · PUENTE DICIEMBRE) -->
+<div class="trip-card-link" data-trip="cantabria" onclick="switchTab('cantabria')" style="border: 2.5px solid #059669; box-shadow: 0 10px 26px rgba(5,150,105,0.16);">
+<div class="card-realizado-stamp" id="stamp-cantabria" style="display:none;">🏆 REALIZADO</div>
+<img alt="Cantabria y Cabárceno" class="trip-card-img" src="img_cantabria/cabarceno_elefantes.jpg"/>
+<div class="trip-card-body">
+<span class="trip-tag" style="background:#059669;color:#FFF;">✅ VIAJE ACEPTADO · 5 al 8 Dic 2026</span>
+<h3>Cantabria Familiar: El Soplao, Bilbao, Costa, Santander &amp; Cabárceno</h3>
+<p>Base reservada en <strong>Casa de Postas (San Mamés de Meruelo)</strong>. Cueva El Soplao, Carmona, Secuoyas, Santillana, Cartes, Bilbao completo (6h), Castro, Noja, Santoña, Laredo, Santander, Liérganes y Safari de Cabárceno.</p>
+<ul class="trip-meta-list">
+<li>👥 <strong>Equipo:</strong> 5 Viajeros (4 Adultos + Marco 4a)</li>
+<li>🚗 <strong>Coche:</strong> Volvo XC60 (~1.150 km · 0 € peajes)</li>
+<li>🏡 <strong>Alojamiento:</strong> ✅ Casa de Postas (366 € / 381 € · 141,30 € pagados)</li>
+<li>🧭 <strong>Planificador:</strong> Checklist interactivo en ruta día a día</li>
+</ul>
+<div class="trip-card-footer">
+<div class="trip-price">~1.042 € <span style="font-size:0.85rem;font-weight:700;color:#059669;">(~208 € / pers)</span></div>
+<button class="btn-portal" style="background:#059669;color:#FFF;">Abrir Ruta en Vivo ➔</button>
+</div>
+<button class="btn-card-toggle-realizado" id="btn-card-toggle-cantabria" onclick="event.stopPropagation(); toggleTripRealizado('cantabria')" type="button">🏆 Marcar Realizado</button>
+</div>
+</div>
 <!-- CARD: GRANADA & SIERRA NEVADA (PUENTE DICIEMBRE) -->
 <div class="trip-card-link" data-trip="granada" onclick="switchTab('granada')">
 <div class="card-realizado-stamp" id="stamp-granada" style="display:none;">🏆 REALIZADO</div>
@@ -5128,27 +5533,6 @@
 <button class="btn-portal" style="background:#DC2626;color:#FFF;">Ver Planificación ➔</button>
 </div>
 <button class="btn-card-toggle-realizado" id="btn-card-toggle-granada" onclick="event.stopPropagation(); toggleTripRealizado('granada')" type="button">🏆 Marcar Realizado</button>
-</div>
-</div>
-<!-- CARD: CANTABRIA & PICOS DE EUROPA (PUENTE DICIEMBRE) -->
-<div class="trip-card-link" data-trip="cantabria" onclick="switchTab('cantabria')">
-<div class="card-realizado-stamp" id="stamp-cantabria" style="display:none;">🏆 REALIZADO</div>
-<img alt="Cantabria y Cabárceno" class="trip-card-img" src="img_cantabria/cabarceno_elefantes.jpg"/>
-<div class="trip-card-body">
-<span class="trip-tag" style="background:#059669;color:#FFF;">Puente Diciembre · 5 al 8 Dic 2026</span>
-<h3>Cantabria Familiar: Cabárceno, Altamira, Santander, Liérganes &amp; Secuoyas</h3>
-<p>Base céntrica en Cabezón de la Sal. Safari en coche entre elefantes y osos en Cabárceno con teleférico, las secuoyas gigantes de Monte Corona (árboles de 40m de cuento), teleférico de Fuente Dé a 1.823m en Picos de Europa, Neocueva de Altamira y cocido lebaniego.</p>
-<ul class="trip-meta-list">
-<li>👥 <strong>Opciones:</strong> 2 Adultos + 1 Niño o 4 Adultos + 1 Niño</li>
-<li>🚗 <strong>Coche:</strong> Volvo XC60 (395 km · 4h 10m · 0 € peajes)</li>
-<li>🏡 <strong>Base:</strong> Casona montañesa con chimenea y cocina</li>
-<li>🌲 <strong>Naturaleza:</strong> Secuoyas + Picos + Fauna salvaje</li>
-</ul>
-<div class="trip-card-footer">
-<div class="trip-price">Desde ~780 € <span style="font-size:0.85rem;font-weight:700;color:#059669;">(~260 € / pers)</span></div>
-<button class="btn-portal" style="background:#059669;color:#FFF;">Ver Planificación ➔</button>
-</div>
-<button class="btn-card-toggle-realizado" id="btn-card-toggle-cantabria" onclick="event.stopPropagation(); toggleTripRealizado('cantabria')" type="button">🏆 Marcar Realizado</button>
 </div>
 </div>
 <!-- CARD 1: SAN SEBASTIÁN -->
@@ -15756,6 +16140,8 @@
           </button>
 </div>
 </div>
+<!-- PLANIFICADOR INTERACTIVO EN RUTA · VIAJE ACEPTADO (CANTABRIA 5–8 DIC 2026) -->
+<section id="live-route-planner-cantabria"></section>
 <!-- GESTOR INTELIGENTE DE FECHAS & ASESOR DE TEMPORADAS BRÚJULA AI (CANTABRIA) -->
 <details class="trip-collapsible">
 <summary class="trip-collapsible-summary">
@@ -27595,6 +27981,500 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
         }
       });
     });
+
+    // =========================================================================
+    // PLANIFICADOR INTERACTIVO EN RUTA · VIAJE ACEPTADO CANTABRIA (5-8 DIC 2026)
+    // =========================================================================
+    const CANTABRIA_LIVE_ROUTE_STORAGE_KEY = 'brujula_cantabria_live_route_v1';
+
+    const CANTABRIA_LIVE_DAYS = [
+      {
+        day: 1,
+        shortLabel: 'Sáb 5',
+        dateISO: '2026-12-05',
+        fullTitle: 'Día 1 · Sábado 5 Dic · El Soplao, Carmona, Secuoyas, Santillana y Cartes',
+        km: '398 km ida + 94 km ruta',
+        stops: [
+          {
+            id: 'd1_salida',
+            time: '06:30 – 11:00',
+            title: '🚗 Salida Quer ➔ Cueva El Soplao',
+            detail: 'A-1 y A-67 (0 € peajes · ~3h 55m). Parada de café en Aguilar de Campoo. Llegar 30 min antes del turno.',
+            maps: 'Cueva El Soplao, Cantabria'
+          },
+          {
+            id: 'd1_soplao',
+            time: '11:30 – 12:45',
+            title: '🚂 Cueva El Soplao (Tren Minero)',
+            detail: 'Turno 11:30h · 15 € adulto / 12,50 € niño. Temperatura 12°C dentro (llevar chaqueta).',
+            maps: 'Cueva El Soplao, Celis, Cantabria'
+          },
+          {
+            id: 'd1_carmona',
+            time: '13:10 – 14:45',
+            title: '🥘 Carmona a pie & Comida en Posada El Puente',
+            detail: 'Cocido montañés y carnes de la zona (~20–25 €/ad). Reservar para las 13:15h.',
+            maps: 'Posada El Puente, Carmona, Cantabria',
+            phone: '942728115',
+            phoneLabel: 'Posada El Puente'
+          },
+          {
+            id: 'd1_secuoyas',
+            time: '15:05 – 15:40',
+            title: '🌲 Bosque de Secuoyas (Cabezón de la Sal)',
+            detail: 'Pasarelas llanas entre secuoyas de 40 m · 100% gratis y perfecto para Marco.',
+            maps: 'Bosque de Secuoyas del Monte Cabezón, Cantabria'
+          },
+          {
+            id: 'd1_santillana',
+            time: '16:05 – 17:45',
+            title: '🏰 Santillana del Mar con calma',
+            detail: 'Colegiata, calles empedradas, sobaos/quesada y luces al anochecer. Opcional: Altamira a 2 km (gratis sáb tarde <17:30 si no hay cola).',
+            maps: 'Santillana del Mar, Cantabria'
+          },
+          {
+            id: 'd1_cartes',
+            time: '18:05 – 19:45',
+            title: '🎄 Poblado Navideño de Cartes',
+            detail: 'Árbol gigante de 65 m, Casa de Papá Noel para Marco, mercado y churros (0 €).',
+            maps: 'Cartes, Cantabria'
+          },
+          {
+            id: 'd1_casa',
+            time: '19:45 – 20:30',
+            title: '🏡 Cena en Cartes o Check-in en Casa de Postas',
+            detail: 'Cena en Cartes (La Plaza, Corocotta o La Bolera) o llegada directa a Casa de Postas (San Mamés de Meruelo · restan 239,70 € / 224,70 €).',
+            maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
+          }
+        ]
+      },
+      {
+        day: 2,
+        shortLabel: 'Dom 6',
+        dateISO: '2026-12-06',
+        fullTitle: 'Día 2 · Domingo 6 Dic · Bilbao (6h a tope), Castro-Urdiales y Noja',
+        km: '~155 km total',
+        stops: [
+          {
+            id: 'd2_salida',
+            time: '09:00 – 10:00',
+            title: '🚗 Salida directos Casa de Postas ➔ Bilbao',
+            detail: 'Directos por A-8 (0 € peajes, sin Supersur). Un solo parking: Arenal o Mercado de la Ribera (~10 €).',
+            maps: 'Parking El Arenal, Bilbao'
+          },
+          {
+            id: 'd2_cascoviejo',
+            time: '10:00 – 12:00',
+            title: '☕ Desayuno + 🏛️ Casco Viejo de Bilbao',
+            detail: 'Desayuno en Casco Viejo / Café Iruña, Siete Calles, Plaza Nueva, Mercado de la Ribera, Catedral y Teatro Arriaga.',
+            maps: 'Plaza Nueva, Bilbao'
+          },
+          {
+            id: 'd2_guggenheim',
+            time: '12:00 – 13:45',
+            title: '🚋 Tranvía al Guggenheim + 🚠 Funicular de Artxanda',
+            detail: 'Puppy, araña «Mamá», zona infantil frente al museo y subida al Funicular de Artxanda (6 € i/v ad · Marco <6 años gratis).',
+            maps: 'Museo Guggenheim Bilbao'
+          },
+          {
+            id: 'd2_pintxos',
+            time: '13:45 – 15:15',
+            title: '🍽️ Pintxos en C/ Diputación (abren en domingo)',
+            detail: 'El Globo (txangurro), La Olla, Zurekin, Barrabás o Café Iruña (~15–18 €/ad).',
+            maps: 'Bar El Globo, Calle Diputación 8, Bilbao'
+          },
+          {
+            id: 'd2_casilda',
+            time: '15:15 – 16:15',
+            title: '🌳 Parque de Doña Casilda y vuelta al coche',
+            detail: 'Estanque de patos y columpios para Marco antes de recoger el Volvo en el parking.',
+            maps: 'Parque de Doña Casilda, Bilbao'
+          },
+          {
+            id: 'd2_castro',
+            time: '16:50 – 18:30',
+            title: '🏰 Castro-Urdiales al atardecer',
+            detail: 'Castillo-Faro de Santa Ana gratis, atardecer ~17:50h, luces del puerto, tiovivo y mercadillo navideño.',
+            maps: 'Castillo-Faro de Santa Ana, Castro-Urdiales'
+          },
+          {
+            id: 'd2_noja',
+            time: '19:10 – 20:00',
+            title: '🎄 Aldea Navideña de Noja',
+            detail: 'Paseo navideño en Noja, a solo 10 min de Casa de Postas.',
+            maps: 'Plaza de la Villa, Noja, Cantabria'
+          },
+          {
+            id: 'd2_cena',
+            time: '20:00 – 21:30',
+            title: '🍽️ Cena en Noja o en Casa de Postas',
+            detail: 'Bar Las Gaviotas, Café Cantábrico o Bar de Tapas Noja (llamar antes), o cena tranquila en casa a 10 min.',
+            maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
+          }
+        ]
+      },
+      {
+        day: 3,
+        shortLabel: 'Lun 7',
+        dateISO: '2026-12-07',
+        fullTitle: 'Día 3 · Lunes 7 Dic · Santoña, Laredo, Santander y Liérganes de noche',
+        km: '~120 km total',
+        stops: [
+          {
+            id: 'd3_salida',
+            time: '08:45 – 09:00',
+            title: '🚗 Salida Casa de Postas ➔ Santoña',
+            detail: 'Solo 15 min de trayecto desde Meruelo.',
+            maps: 'La Cañuta, Santoña, Cantabria'
+          },
+          {
+            id: 'd3_santona',
+            time: '09:00 – 10:00',
+            title: '☕ Desayuno en Santoña (La Cañuta) + paseo y anchoas',
+            detail: 'La Cañuta abre 08:30h (junto a Pza. San Antonio). Paseo marítimo, Fuerte de San Martín y compra de anchoas en obrador.',
+            maps: 'La Cañuta Panadería, Santoña, Cantabria',
+            phone: '942131468',
+            phoneLabel: 'La Cañuta'
+          },
+          {
+            id: 'd3_laredo',
+            time: '10:15 – 10:55',
+            title: '🏴‍☠️ Laredo: Túnel de La Atalaya y Puebla Vieja',
+            detail: 'A 15 min de Santoña bordeando la ría. Aparcar junto a la Puebla Vieja · 0 €.',
+            maps: 'Túnel de La Atalaya, Laredo, Cantabria'
+          },
+          {
+            id: 'd3_camino_santander',
+            time: '11:00 – 11:45',
+            title: '🚗 A-8 directa Laredo ➔ Santander (La Magdalena)',
+            detail: '40–45 min por autovía A-8 (0 € peajes) hasta la Península de La Magdalena.',
+            maps: 'Península de La Magdalena, Santander'
+          },
+          {
+            id: 'd3_magdalena',
+            time: '11:45 – 13:35',
+            title: '🐧 Península de La Magdalena + Sardinero (0 €)',
+            detail: '¡Clavado para ver comer a los pingüinos (12:00h) y focas (12:15h)! 3 Carabelas piratas, parque infantil y paseo Sardinero.',
+            maps: 'Parque Marino de La Magdalena, Santander'
+          },
+          {
+            id: 'd3_comida',
+            time: '13:45 – 15:15',
+            title: '🍽️ Comida a pie en Barrio Pesquero',
+            detail: 'Los Peñucas (menú marinero ~21–25 €), La Nueva Gaviota o El Muelle. Conviene reservar.',
+            maps: 'Restaurante Los Peñucas, Barrio Pesquero, Santander'
+          },
+          {
+            id: 'd3_funicular',
+            time: '15:30 – 17:00',
+            title: '🚠 Funicular del Río de la Pila (0 €) + Bahía y Centro Botín',
+            detail: 'Funicular gratuito (06:00–24:00h) con mirador panorámico para Marco + paseo llano por Jardines de Pereda y Centro Botín.',
+            maps: 'Funicular del Río de la Pila, Santander'
+          },
+          {
+            id: 'd3_navidad',
+            time: '17:00 – 19:00',
+            title: '🎄 Navidad en Santander Centro',
+            detail: 'Encendido de luces (~17:50h), tobogán de trineos, pista de hielo, tiovivo y mercado navideño en Plaza Porticada.',
+            maps: 'Plaza Porticada, Santander'
+          },
+          {
+            id: 'd3_lierganes',
+            time: '19:25 – 20:30',
+            title: '🌉 Liérganes iluminado + chocolate con churros',
+            detail: 'Puente Mayor iluminado, estatua del Hombre Pez y chocolate con churros (Las Hijas del Pez o Boulevard 8).',
+            maps: 'Puente Mayor de Liérganes, Cantabria'
+          },
+          {
+            id: 'd3_casa',
+            time: '20:50',
+            title: '🏡 Vuelta y cena tranquila en Casa de Postas',
+            detail: '20 min desde Liérganes a Meruelo. Preparar maletas para el check-out de mañana.',
+            maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
+          }
+        ]
+      },
+      {
+        day: 4,
+        shortLabel: 'Mar 8',
+        dateISO: '2026-12-08',
+        fullTitle: 'Día 4 · Martes 8 Dic · Safari Completo Cabárceno (6h) & Regreso a Quer',
+        km: '16 km parque + 375 km regreso',
+        stops: [
+          {
+            id: 'd4_checkout',
+            time: '08:50 – 09:25',
+            title: '🧳 Check-out Casa de Postas ➔ Cabárceno',
+            detail: 'Cargar maletas en el Volvo XC60 y salida hacia Cabárceno (a solo 15 min de Meruelo).',
+            maps: 'Parque de la Naturaleza de Cabárceno, Obregón, Cantabria'
+          },
+          {
+            id: 'd4_safari',
+            time: '09:30 – 12:00',
+            title: '🐘 Safari en Volvo XC60 por Cabárceno',
+            detail: 'Elefantes, osos pardos, jirafas, gorilas, tigres y Mirador de Rubí (entradas online recomendadas).',
+            maps: 'Parque de la Naturaleza de Cabárceno, Cantabria'
+          },
+          {
+            id: 'd4_teleferico',
+            time: '12:00 – 14:15',
+            title: '🚠 Teleférico gratis + 🦭 Leones Marinos y Rapaces',
+            detail: 'Teleférico panorámico incluido en la entrada + exhibiciones de leones marinos y aves rapaces.',
+            maps: 'Teleférico Cabárceno, Cantabria'
+          },
+          {
+            id: 'd4_comida',
+            time: '14:15 – 15:35',
+            title: '🍲 Comida en Cabárceno (o salida Obregón)',
+            detail: 'Restaurante Los Osos, Cafetería La Mina (junto a Leones Marinos) o Taberna La Mina en Obregón al salir.',
+            maps: 'Restaurante Los Osos, Cabárceno, Cantabria'
+          },
+          {
+            id: 'd4_vuelta',
+            time: '15:45 – 19:45',
+            title: '🚗 Regreso directo por A-67 y A-1 a Quer',
+            detail: '375 km · 0 € peajes · parada corta de descanso en Aguilar de Campoo. ¡Fin del viaje!',
+            maps: 'Quer, Guadalajara'
+          }
+        ]
+      }
+    ];
+
+    function detectDefaultCantabriaDay() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, '0');
+      const d = String(now.getDate()).padStart(2, '0');
+      const todayISO = `${y}-${m}-${d}`;
+      const match = CANTABRIA_LIVE_DAYS.find(dayObj => dayObj.dateISO === todayISO);
+      return match ? match.day : 1;
+    }
+
+    function loadCantabriaLiveState() {
+      try {
+        const raw = localStorage.getItem(CANTABRIA_LIVE_ROUTE_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            return {
+              checked: parsed.checked || {},
+              activeDay: parsed.activeDay || detectDefaultCantabriaDay(),
+              onlyPending: !!parsed.onlyPending
+            };
+          }
+        }
+      } catch (e) {}
+      return {
+        checked: {},
+        activeDay: detectDefaultCantabriaDay(),
+        onlyPending: false
+      };
+    }
+
+    let cantabriaLiveState = loadCantabriaLiveState();
+
+    function saveCantabriaLiveState() {
+      try {
+        localStorage.setItem(CANTABRIA_LIVE_ROUTE_STORAGE_KEY, JSON.stringify(cantabriaLiveState));
+      } catch (e) {}
+    }
+
+    function setCantabriaLiveDay(dayNum) {
+      cantabriaLiveState.activeDay = dayNum;
+      saveCantabriaLiveState();
+      renderCantabriaLivePlanners();
+    }
+
+    function toggleCantabriaLiveStop(stopId) {
+      if (cantabriaLiveState.checked[stopId]) {
+        delete cantabriaLiveState.checked[stopId];
+      } else {
+        const now = new Date();
+        const hh = String(now.getHours()).padStart(2, '0');
+        const mm = String(now.getMinutes()).padStart(2, '0');
+        cantabriaLiveState.checked[stopId] = `${hh}:${mm}`;
+      }
+      saveCantabriaLiveState();
+      renderCantabriaLivePlanners();
+    }
+
+    function toggleCantabriaLiveOnlyPending() {
+      cantabriaLiveState.onlyPending = !cantabriaLiveState.onlyPending;
+      saveCantabriaLiveState();
+      renderCantabriaLivePlanners();
+    }
+
+    function resetCantabriaLiveDay(dayNum) {
+      const dayObj = CANTABRIA_LIVE_DAYS.find(d => d.day === dayNum);
+      if (!dayObj) return;
+      if (!confirm(`¿Desmarcar todas las paradas del ${dayObj.shortLabel}?`)) return;
+      dayObj.stops.forEach(s => { delete cantabriaLiveState.checked[s.id]; });
+      saveCantabriaLiveState();
+      renderCantabriaLivePlanners();
+    }
+
+    function scrollToCantabriaSection(selector) {
+      const el = document.querySelector(selector);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function buildCantabriaLivePlannerHTML(mode) {
+      const allStops = CANTABRIA_LIVE_DAYS.flatMap(d => d.stops);
+      const totalAll = allStops.length;
+      const doneAll = allStops.filter(s => !!cantabriaLiveState.checked[s.id]).length;
+      const pctAll = Math.round((doneAll / totalAll) * 100);
+
+      const currentDayObj = CANTABRIA_LIVE_DAYS.find(d => d.day === cantabriaLiveState.activeDay) || CANTABRIA_LIVE_DAYS[0];
+      const dayDoneCount = currentDayObj.stops.filter(s => !!cantabriaLiveState.checked[s.id]).length;
+      const dayTotalCount = currentDayObj.stops.length;
+
+      const nextIdx = currentDayObj.stops.findIndex(s => !cantabriaLiveState.checked[s.id]);
+      const nextStop = nextIdx >= 0 ? currentDayObj.stops[nextIdx] : null;
+      const afterNextStop = (nextIdx >= 0 && nextIdx + 1 < currentDayObj.stops.length) ? currentDayObj.stops[nextIdx + 1] : null;
+
+      let nextBoxHTML = '';
+      if (nextStop) {
+        const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(nextStop.maps)}`;
+        const phoneBtn = nextStop.phone
+          ? `<a class="btn-live-maps" href="tel:${nextStop.phone}" onclick="event.stopPropagation()">📞 ${nextStop.phoneLabel || 'Llamar'}</a>`
+          : '';
+        const afterLine = afterNextStop
+          ? `<div style="margin-top:6px; font-size:0.76rem; color:#A7F3D0; font-weight:700;">⏭️ Después (${afterNextStop.time}): ${afterNextStop.title}</div>`
+          : `<div style="margin-top:6px; font-size:0.76rem; color:#A7F3D0; font-weight:700;">🏁 Última parada del ${currentDayObj.shortLabel}</div>`;
+        nextBoxHTML = `
+          <div class="live-next-box">
+            <div style="flex:1; min-width:220px;">
+              <div class="live-next-eyebrow">▶️ SIGUIENTE PARADA · ${currentDayObj.shortLabel.toUpperCase()} · ${nextStop.time}</div>
+              <div class="live-next-title">${nextStop.title}</div>
+              <p class="live-next-note">${nextStop.detail}</p>
+              ${afterLine}
+            </div>
+            <div class="live-next-actions">
+              <button type="button" class="btn-live-primary" onclick="toggleCantabriaLiveStop('${nextStop.id}')">✅ Marcar como hecha</button>
+              <a class="btn-live-maps" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">📍 Google Maps</a>
+              ${phoneBtn}
+            </div>
+          </div>`;
+      } else {
+        const nextDayBtn = currentDayObj.day < 4
+          ? `<button type="button" class="btn-live-primary" onclick="setCantabriaLiveDay(${currentDayObj.day + 1})">Ir al Día ${currentDayObj.day + 1} ➔</button>`
+          : '';
+        nextBoxHTML = `
+          <div class="live-next-box all-done">
+            <div style="flex:1; min-width:220px;">
+              <div class="live-next-eyebrow">🎉 ¡${currentDayObj.shortLabel.toUpperCase()} COMPLETADO AL 100%!</div>
+              <div class="live-next-title">${currentDayObj.day < 4 ? 'Todas las paradas de hoy están marcadas como hechas' : '🏆 ¡Viaje a Cantabria completado al 100%!'}</div>
+              <p class="live-next-note">${currentDayObj.day < 4 ? 'Pulsa para revisar ya el plan y la hora de salida de mañana.' : '¡Esperamos que hayáis disfrutado muchísimo con Marco!'}</p>
+            </div>
+            <div class="live-next-actions">${nextDayBtn}</div>
+          </div>`;
+      }
+
+      const dayTabsHTML = CANTABRIA_LIVE_DAYS.map(d => {
+        const dDone = d.stops.filter(s => !!cantabriaLiveState.checked[s.id]).length;
+        const dTot = d.stops.length;
+        const isComplete = dDone === dTot;
+        const isActive = d.day === currentDayObj.day;
+        return `
+          <button type="button" class="live-day-tab ${isActive ? 'active' : ''} ${isComplete ? 'day-complete' : ''}" onclick="setCantabriaLiveDay(${d.day})">
+            <span class="live-day-tab-title">${isComplete ? '✅ ' : ''}Día ${d.day} · ${d.shortLabel}</span>
+            <span class="live-day-tab-sub">${dDone}/${dTot} paradas</span>
+          </button>`;
+      }).join('');
+
+      const visibleStops = cantabriaLiveState.onlyPending
+        ? currentDayObj.stops.filter(s => !cantabriaLiveState.checked[s.id])
+        : currentDayObj.stops;
+
+      const stopsHTML = visibleStops.length
+        ? visibleStops.map(s => {
+            const doneTime = cantabriaLiveState.checked[s.id];
+            const isDone = !!doneTime;
+            const isNext = nextStop && nextStop.id === s.id;
+            const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.maps)}`;
+            const statusPill = isDone
+              ? `<span class="live-stop-status-pill pill-done">✅ HECHO · ${doneTime}</span>`
+              : (isNext
+                  ? `<span class="live-stop-status-pill pill-next">▶️ TOCA AHORA / SIGUIENTE</span>`
+                  : `<span class="live-stop-status-pill pill-todo">⏳ PENDIENTE</span>`);
+            const phoneLink = s.phone
+              ? `<a class="live-mini-link tel-link" href="tel:${s.phone}" onclick="event.stopPropagation()">📞 ${s.phone}</a>`
+              : '';
+            return `
+              <div class="live-stop-row ${isDone ? 'is-done' : ''} ${isNext ? 'is-next' : ''}" onclick="toggleCantabriaLiveStop('${s.id}')">
+                <input type="checkbox" class="live-stop-check" ${isDone ? 'checked' : ''} onclick="event.stopPropagation(); toggleCantabriaLiveStop('${s.id}')" aria-label="Marcar ${s.title}"/>
+                <div class="live-stop-body">
+                  <div class="live-stop-meta">
+                    <span class="live-stop-time">🕒 ${s.time}</span>
+                    ${statusPill}
+                  </div>
+                  <div class="live-stop-title">${s.title}</div>
+                  <div class="live-stop-detail">${s.detail}</div>
+                  <div class="live-stop-actions">
+                    <a class="live-mini-link maps-link" href="${mapsUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">📍 Abrir en Google Maps</a>
+                    ${phoneLink}
+                  </div>
+                </div>
+              </div>`;
+          }).join('')
+        : `<div style="text-align:center; padding:18px; color:#047857; font-weight:700; background:#F0FDF4; border-radius:10px; border:1px dashed #86EFAC;">✅ No quedan paradas pendientes en el Día ${currentDayObj.day}.</div>`;
+
+      const rightCta = mode === 'overview'
+        ? `<button type="button" class="live-footer-btn-cta" onclick="switchTab('cantabria')">🌲 Ficha completa de Cantabria (Casa de Postas, comidas y presupuesto) ➔</button>`
+        : `<div style="display:flex; flex-wrap:wrap; gap:6px;">
+             <button type="button" class="live-footer-btn" onclick="scrollToCantabriaSection('#pinned-card-casa-postas')">🏡 Casa de Postas</button>
+             <button type="button" class="live-footer-btn" onclick="scrollToCantabriaSection('#meals-section-cantabria')">🍽️ Comidas</button>
+             <button type="button" class="live-footer-btn" onclick="scrollToCantabriaSection('#ct-paid-expenses-panel')">💶 Gastos</button>
+           </div>`;
+
+      return `
+        <div class="live-route-card">
+          <div class="live-route-header">
+            <div style="flex:1; min-width:240px;">
+              <div class="live-route-badge-row">
+                <span class="live-route-badge">✅ VIAJE ACEPTADO · EN RUTA</span>
+                <span class="live-route-badge-sub">🏡 Casa de Postas (Meruelo) · 5–8 Dic 2026</span>
+              </div>
+              <h2 class="live-route-title">🧭 Planificador en Ruta: Cantabria día a día</h2>
+              <p class="live-route-sub">Ve marcando cada parada según la vais viendo (se guarda automáticamente en tu móvil) para saber al instante qué toca luego y a qué hora.</p>
+            </div>
+            <div class="live-route-progress-wrap">
+              <div class="live-route-progress-top">
+                <span>Progreso del viaje</span>
+                <span style="color:#059669;">${doneAll}/${totalAll} · ${pctAll}%</span>
+              </div>
+              <div class="live-route-progress-bar">
+                <div class="live-route-progress-fill" style="width:${pctAll}%;"></div>
+              </div>
+            </div>
+          </div>
+          ${nextBoxHTML}
+          <div class="live-day-tabs">${dayTabsHTML}</div>
+          <div class="live-day-summary-bar">
+            <strong>${currentDayObj.fullTitle}</strong>
+            <span>🚗 ${currentDayObj.km} · <strong>${dayDoneCount}/${dayTotalCount}</strong> hechas</span>
+          </div>
+          <div class="live-stops-list">${stopsHTML}</div>
+          <div class="live-route-footer">
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              <button type="button" class="live-footer-btn ${cantabriaLiveState.onlyPending ? 'active' : ''}" onclick="toggleCantabriaLiveOnlyPending()">
+                ${cantabriaLiveState.onlyPending ? '👁️ Ver todas las paradas' : '🔎 Ver solo pendientes'}
+              </button>
+              <button type="button" class="live-footer-btn" onclick="resetCantabriaLiveDay(${currentDayObj.day})">🔄 Reiniciar ${currentDayObj.shortLabel}</button>
+            </div>
+            ${rightCta}
+          </div>
+        </div>`;
+    }
+
+    function renderCantabriaLivePlanners() {
+      const ov = document.getElementById('live-route-planner-overview');
+      if (ov) ov.innerHTML = buildCantabriaLivePlannerHTML('overview');
+      const ct = document.getElementById('live-route-planner-cantabria');
+      if (ct) ct.innerHTML = buildCantabriaLivePlannerHTML('cantabria');
+    }
+
+    document.addEventListener('DOMContentLoaded', renderCantabriaLivePlanners);
 </script>
 <!-- BOTÓN FLOTANTE ASISTENTE BRÚJULA AI (ACCESIBLE EN ESCRITORIO) -->
 <div id="brujula-ai-fab" onclick="switchTab('asistente')" title="Abrir Asistente Inteligente Brújula AI">

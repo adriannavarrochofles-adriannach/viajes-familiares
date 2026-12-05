@@ -2288,3 +2288,11 @@ DETALLE DE LAS MEJORAS APLICADAS:
     - **15:30–17:00h** **Funicular del Río de la Pila (0 €)** + paseo Bahía y Centro Botín.
     - **17:00–19:00h** Navidad en Santander Centro ➔ **19:25–20:30h** Liérganes iluminado + chocolate con churros ➔ **20:50h** Cena en Casa de Postas.
 - **Actualización Técnica**: Desmarcado `#chk-ct-solares` en `index.html`, actualizados timeline, desglose de km, módulo de comidas, tabla de presupuesto, alerta de reservas, `CANTABRIA_MAP_DATA`, `shareWhatsApp`, planificador Outlook (`v6`) y metadatos de `cantabria.html`.
+
+### [2026-12-05 11:00] - CANTABRIA (5–8 DIC 2026) - PLANIFICADOR INTERACTIVO EN RUTA (VIAJE ACEPTADO) EN PORTADA Y PESTAÑA CANTABRIA
+- **Nueva Funcionalidad en `index.html`**: Incorporado módulo interactivo **«🧭 Planificador en Ruta: Cantabria día a día»** tanto al inicio de la portada (`#tab-overview`) como al principio de la pestaña de Cantabria (`#tab-cantabria`), sincronizados entre sí mediante `localStorage` (`brujula_cantabria_live_route_v1`).
+- **Características Clave**:
+  * **30 paradas completas** repartidas en los 4 días aceptados (Sáb 5: 7 · Dom 6: 8 · Lun 7: 10 · Mar 8: 5), con auto-detección automática del día actual.
+  * **Tarjeta destacada «▶️ SIGUIENTE PARADA»** con hora, detalle práctico, avance de la parada posterior (`⏭️ Después`), botón rápido **«✅ Marcar como hecha»**, enlace directo a **📍 Google Maps** y llamadas directas (`tel:`) donde aplica (*Posada El Puente* y *La Cañuta*).
+  * **Checklist táctil** con hora real de completado, barra de progreso global (`X/30`), filtro de *Ver solo pendientes* y reinicio por día.
+  * Actualizada la tarjeta de Cantabria en `#tab-overview` al puesto #1 con distintivo **«✅ VIAJE ACEPTADO · 5 al 8 Dic 2026»** y datos reales de **Casa de Postas (Meruelo)**.

@@ -2339,3 +2339,10 @@ DETALLE DE LAS MEJORAS APLICADAS:
   * **Sin funicular ni barco:** Paseo llano por **Casco Viejo** (`10:05–11:25h`) ➔ **Paseo de la Ría y entorno Guggenheim** (`11:35–13:15h`: Puente Zubizuri, **Puppy**, araña «Mamá», fuente de bolas, Tulipanes, Puente de La Salve, Torre Iberdrola, parque infantil frente al museo y Doña Casilda opcional) ➔ **Pintxos en C/ Diputación / Café Iruña** (`13:25–14:55h`, a 4 min a pie de vuelta al coche).
   * **15:00 – 18:00h:** Salida tras comer a **Castro-Urdiales** (30 min A-8, Parking Saba Amestoy) para **café de sobremesa**, Castillo-Faro de Santa Ana (gratis), tiovivo y luces (~17:50h) ➔ **Noja opcional** (`18:40–19:30h`) y vuelta a Casa de Postas.
 - Actualizados `CANTABRIA_LIVE_DAYS`, timeline, comidas, actividades, `CANTABRIA_MAP_DATA` y `OUTLOOK_DAYS_CONFIG` en `index.html`. Validado con `node --check` y Playwright móvil.
+
+### [2026-12-05 19:02] - CANTABRIA - DÍA 3 (LUN 7 DIC · SANTANDER): ELIMINADO FUNICULAR DEL RÍO DE LA PILA Y OPCIONES DE COCIDO ABIERTAS EN LUNES
+- **Ajuste Solicitado por Adrián en Ruta**:
+  * **Sin Funicular del Río de la Pila:** Sustituido en el Día 3 (`d3_funicular`, timeline, tabla de actividades, `CANTABRIA_MAP_DATA`, `OUTLOOK_DAYS_CONFIG` y WhatsApp) por **paseo llano por la Bahía de Santander, Jardines de Pereda, Paseo Marítimo, Grúa de Piedra, Los Raqueros y mirador exterior del Centro Botín** desde **Parking Indigo Alfonso XIII – Centro Botín**.
+  * **Comida en Santander (lunes 7 dic · Puente de Diciembre):** Retirada *La Nueva Gaviota* (cierra lunes) del checklist y añadidas opciones de cocido verificadas abiertas en lunes tras llenarse *Bodega Fuente Dé* y *Mesón Campos*: **Parrilla Ginés** (El Sardinero · cocido lebaniego lunes + montañés diario), **La Taberna del Herrero** (Hernán Cortés 47 y C/ Rubio 4), **Bodega del Riojano** (reserva online), **La Atalaya de Mayte** (El Sardinero · cocido montañés fijo en carta) y **La Casa del Indiano** (Mercado del Este), manteniendo *Los Peñucas* como plan B marinero.
+- Validado con `node --check` y Playwright móvil (390px, 0 errores JS, 0px desbordamiento).
+

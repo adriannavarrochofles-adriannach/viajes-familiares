@@ -2304,3 +2304,12 @@ DETALLE DE LAS MEJORAS APLICADAS:
   * **📍 Llegada** (hora exacta de llegada a la parada)
   * **⏱️ Duración** (tiempo que dura la parada/visita/comida)
 - En el avance `⏭️ Después` también aparece a qué hora hay que salir y cuánto se tarda en llegar a la siguiente parada.
+
+### [2026-12-05 12:30] - CANTABRIA - CORRECCIÓN DÍA 1 EN CHECKLIST Y PORTAL (SECUOYAS + BOCATA ➔ ALTAMIRA ➔ SANTILLANA ➔ CARTES)
+- **Corrección Solicitada por Adrián en Ruta**: Eliminada parada en Carmona/Posada El Puente del Día 1 y fijada la secuencia exacta aceptada:
+  1. **13:05 – 14:40h | Bosque de Secuoyas + Bocata allí** (Salida 12:45h de El Soplao · 20 min / 18 km · 1h 35m).
+  2. **15:00 – 16:30h | Museo y Neocueva de Altamira (gratis sáb tarde en taquilla desde 14:00h)** (Salida 14:40h · 20 min / 17 km · 1h 30m).
+  3. **16:35 – 17:55h | Santillana del Mar** (Salida 16:30h · 5 min / 2 km · 1h 20m).
+  4. **18:15 – 19:50h | Poblado Navideño de Cartes** (Salida 17:55h · 20 min / 14 km · 1h 35m).
+  5. **19:50 – 20:35h | Cena en Cartes o Check-in en Casa de Postas** (45 min / 55 km).
+- Actualizados checklist interactivo (`CANTABRIA_LIVE_DAYS`), timeline, comidas (bocata Secuoyas), alerta de Altamira y mapas en `index.html`.

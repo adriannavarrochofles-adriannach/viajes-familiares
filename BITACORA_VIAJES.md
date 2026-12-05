@@ -2346,3 +2346,12 @@ DETALLE DE LAS MEJORAS APLICADAS:
   * **Comida en Santander (lunes 7 dic · Puente de Diciembre):** Retirada *La Nueva Gaviota* (cierra lunes) del checklist y añadidas opciones de cocido verificadas abiertas en lunes tras llenarse *Bodega Fuente Dé* y *Mesón Campos*: **Parrilla Ginés** (El Sardinero · cocido lebaniego lunes + montañés diario), **La Taberna del Herrero** (Hernán Cortés 47 y C/ Rubio 4), **Bodega del Riojano** (reserva online), **La Atalaya de Mayte** (El Sardinero · cocido montañés fijo en carta) y **La Casa del Indiano** (Mercado del Este), manteniendo *Los Peñucas* como plan B marinero.
 - Validado con `node --check` y Playwright móvil (390px, 0 errores JS, 0px desbordamiento).
 
+### [2026-12-05 23:16] - CANTABRIA - DÍA 3 (LUN 7 DIC · SANTANDER): RESERVA CONFIRMADA EN MESÓN CAMPOS (14:00H · COCIDO LEBANIEGO)
+- **Reserva Confirmada por Adrián:**
+  * **Mesón Campos** (`C/ Hernán Cortés, 40`, entre Pombo y Puertochico · ☎ `942 31 47 69` · `https://mesoncampos.es/cocido-santander/`) reservado para el **lunes 7 de diciembre a las 14:00h** para **Cocido Lebaniego**.
+- **Ajustes en `index.html` (`CANTABRIA_LIVE_DAYS`, timeline, bloque de comidas, `CANTABRIA_MAP_DATA`, `OUTLOOK_DAYS_CONFIG` y WhatsApp):**
+  * Fijada comida `14:00 – 15:40h` con botón directo de llamada (`942314769`) y GPS a Mesón Campos.
+  * **Estrategia de parking único:** **Parking Indigo Alfonso XIII – Centro Botín** (`Plaza Alfonso XIII, 5` · 6–7 min a pie llano a Mesón Campos y a 1 min del coche al terminar las luces en Plaza Porticada a las 19:00h) con Plan B más cercano al mesón: **Interparking Castelar** (`C/ Castelar, s/n` · 3–4 min a pie · 565 plazas · 24h), advirtiendo que **Parking Pombo sigue cerrado por obras**.
+  * Reajustado paseo llano por Puertochico, Paseo de Pereda, Jardines de Pereda y Centro Botín a `15:45 – 17:05h` y Navidad a `17:05 – 19:00h`.
+- Validado con `node --check` y Playwright móvil (390px, 0 errores JS, 0px desbordamiento).
+

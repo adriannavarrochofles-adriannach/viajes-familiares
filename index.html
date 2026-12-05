@@ -5235,10 +5235,65 @@
       font-weight: 800;
       cursor: pointer;
     }
+    .live-timing-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 7px;
+      margin-bottom: 5px;
+    }
+    .live-timing-chip {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-radius: 8px;
+      padding: 5px 7px;
+      line-height: 1.25;
+    }
+    .live-stop-row.is-next .live-timing-chip {
+      background: #FFFFFF;
+      border-color: #A7F3D0;
+    }
+    .live-timing-label {
+      display: block;
+      font-size: 0.65rem;
+      font-weight: 800;
+      color: #64748B;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .live-timing-val {
+      display: block;
+      font-size: 0.77rem;
+      font-weight: 800;
+      color: #0F172A;
+      margin-top: 1px;
+      font-variant-numeric: tabular-nums;
+    }
+    .live-next-timing-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 8px;
+      margin-bottom: 6px;
+    }
+    .live-next-timing-chip {
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(110, 231, 183, 0.32);
+      border-radius: 8px;
+      padding: 5px 8px;
+      line-height: 1.25;
+    }
+    .live-next-timing-chip .live-timing-label {
+      color: #6EE7B7;
+    }
+    .live-next-timing-chip .live-timing-val {
+      color: #FFFFFF;
+    }
     @media (max-width: 640px) {
       .live-route-card { padding: 14px 13px; }
       .live-route-title { font-size: 1.08rem; }
       .live-day-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .live-timing-grid, .live-next-timing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .live-next-actions { width: 100%; }
       .btn-live-primary, .btn-live-maps { flex: 1; justify-content: center; }
     }
@@ -27998,13 +28053,21 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd1_salida',
             time: '06:30 – 11:00',
+            depart: '06:30h (Quer)',
+            travel: '4h 30m (3h 55m + café · 398 km)',
+            arrive: '11:00h',
+            duration: '30 min margen',
             title: '🚗 Salida Quer ➔ Cueva El Soplao',
-            detail: 'A-1 y A-67 (0 € peajes · ~3h 55m). Parada de café en Aguilar de Campoo. Llegar 30 min antes del turno.',
+            detail: 'A-1 y A-67 (0 € peajes). Parada de café en Aguilar de Campoo. Llegar 30 min antes del turno.',
             maps: 'Cueva El Soplao, Cantabria'
           },
           {
             id: 'd1_soplao',
             time: '11:30 – 12:45',
+            depart: '11:00h (parking)',
+            travel: '0 min (en recinto)',
+            arrive: '11:30h (turno)',
+            duration: '1h 15m',
             title: '🚂 Cueva El Soplao (Tren Minero)',
             detail: 'Turno 11:30h · 15 € adulto / 12,50 € niño. Temperatura 12°C dentro (llevar chaqueta).',
             maps: 'Cueva El Soplao, Celis, Cantabria'
@@ -28012,6 +28075,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd1_carmona',
             time: '13:10 – 14:45',
+            depart: '12:45h (El Soplao)',
+            travel: '25 min coche (18 km)',
+            arrive: '13:10h',
+            duration: '1h 35m',
             title: '🥘 Carmona a pie & Comida en Posada El Puente',
             detail: 'Cocido montañés y carnes de la zona (~20–25 €/ad). Reservar para las 13:15h.',
             maps: 'Posada El Puente, Carmona, Cantabria',
@@ -28021,6 +28088,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd1_secuoyas',
             time: '15:05 – 15:40',
+            depart: '14:45h (Carmona)',
+            travel: '20 min coche (16 km)',
+            arrive: '15:05h',
+            duration: '35 min',
             title: '🌲 Bosque de Secuoyas (Cabezón de la Sal)',
             detail: 'Pasarelas llanas entre secuoyas de 40 m · 100% gratis y perfecto para Marco.',
             maps: 'Bosque de Secuoyas del Monte Cabezón, Cantabria'
@@ -28028,6 +28099,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd1_santillana',
             time: '16:05 – 17:45',
+            depart: '15:40h (Secuoyas)',
+            travel: '25 min coche (21 km)',
+            arrive: '16:05h',
+            duration: '1h 40m',
             title: '🏰 Santillana del Mar con calma',
             detail: 'Colegiata, calles empedradas, sobaos/quesada y luces al anochecer. Opcional: Altamira a 2 km (gratis sáb tarde <17:30 si no hay cola).',
             maps: 'Santillana del Mar, Cantabria'
@@ -28035,6 +28110,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd1_cartes',
             time: '18:05 – 19:45',
+            depart: '17:45h (Santillana)',
+            travel: '20 min coche (14 km)',
+            arrive: '18:05h',
+            duration: '1h 40m',
             title: '🎄 Poblado Navideño de Cartes',
             detail: 'Árbol gigante de 65 m, Casa de Papá Noel para Marco, mercado y churros (0 €).',
             maps: 'Cartes, Cantabria'
@@ -28042,6 +28121,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd1_casa',
             time: '19:45 – 20:30',
+            depart: '19:45h (Cartes)',
+            travel: '45 min coche (55 km · A-8)',
+            arrive: '20:30h',
+            duration: 'Check-in / Cena',
             title: '🏡 Cena en Cartes o Check-in en Casa de Postas',
             detail: 'Cena en Cartes (La Plaza, Corocotta o La Bolera) o llegada directa a Casa de Postas (San Mamés de Meruelo · restan 239,70 € / 224,70 €).',
             maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
@@ -28058,41 +28141,65 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd2_salida',
             time: '09:00 – 10:00',
+            depart: '09:00h (Casa)',
+            travel: '1h 00m coche (75 km · A-8)',
+            arrive: '10:00h',
+            duration: '1h 00m viaje',
             title: '🚗 Salida directos Casa de Postas ➔ Bilbao',
             detail: 'Directos por A-8 (0 € peajes, sin Supersur). Un solo parking: Arenal o Mercado de la Ribera (~10 €).',
             maps: 'Parking El Arenal, Bilbao'
           },
           {
             id: 'd2_cascoviejo',
-            time: '10:00 – 12:00',
+            time: '10:05 – 12:00',
+            depart: '10:00h (Parking)',
+            travel: '3 min a pie',
+            arrive: '10:05h',
+            duration: '1h 55m',
             title: '☕ Desayuno + 🏛️ Casco Viejo de Bilbao',
             detail: 'Desayuno en Casco Viejo / Café Iruña, Siete Calles, Plaza Nueva, Mercado de la Ribera, Catedral y Teatro Arriaga.',
             maps: 'Plaza Nueva, Bilbao'
           },
           {
             id: 'd2_guggenheim',
-            time: '12:00 – 13:45',
+            time: '12:10 – 13:45',
+            depart: '12:00h (Arriaga)',
+            travel: '10 min tranvía',
+            arrive: '12:10h',
+            duration: '1h 35m',
             title: '🚋 Tranvía al Guggenheim + 🚠 Funicular de Artxanda',
             detail: 'Puppy, araña «Mamá», zona infantil frente al museo y subida al Funicular de Artxanda (6 € i/v ad · Marco <6 años gratis).',
             maps: 'Museo Guggenheim Bilbao'
           },
           {
             id: 'd2_pintxos',
-            time: '13:45 – 15:15',
+            time: '13:55 – 15:15',
+            depart: '13:45h (Guggenheim)',
+            travel: '10–12 min a pie',
+            arrive: '13:55h',
+            duration: '1h 20m',
             title: '🍽️ Pintxos en C/ Diputación (abren en domingo)',
             detail: 'El Globo (txangurro), La Olla, Zurekin, Barrabás o Café Iruña (~15–18 €/ad).',
             maps: 'Bar El Globo, Calle Diputación 8, Bilbao'
           },
           {
             id: 'd2_casilda',
-            time: '15:15 – 16:15',
+            time: '15:25 – 16:15',
+            depart: '15:15h (Diputación)',
+            travel: '10 min a pie',
+            arrive: '15:25h',
+            duration: '50 min',
             title: '🌳 Parque de Doña Casilda y vuelta al coche',
-            detail: 'Estanque de patos y columpios para Marco antes de recoger el Volvo en el parking.',
+            detail: 'Estanque de patos y columpios para Marco antes de volver al parking Arenal/Ribera (15 min tranvía/pie).',
             maps: 'Parque de Doña Casilda, Bilbao'
           },
           {
             id: 'd2_castro',
             time: '16:50 – 18:30',
+            depart: '16:20h (Bilbao)',
+            travel: '30 min coche (35 km · A-8)',
+            arrive: '16:50h',
+            duration: '1h 40m',
             title: '🏰 Castro-Urdiales al atardecer',
             detail: 'Castillo-Faro de Santa Ana gratis, atardecer ~17:50h, luces del puerto, tiovivo y mercadillo navideño.',
             maps: 'Castillo-Faro de Santa Ana, Castro-Urdiales'
@@ -28100,13 +28207,21 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd2_noja',
             time: '19:10 – 20:00',
+            depart: '18:30h (Castro)',
+            travel: '40 min coche (42 km · A-8)',
+            arrive: '19:10h',
+            duration: '50 min',
             title: '🎄 Aldea Navideña de Noja',
             detail: 'Paseo navideño en Noja, a solo 10 min de Casa de Postas.',
             maps: 'Plaza de la Villa, Noja, Cantabria'
           },
           {
             id: 'd2_cena',
-            time: '20:00 – 21:30',
+            time: '20:10 – 21:30',
+            depart: '20:00h (Noja)',
+            travel: '10 min coche a casa (7 km)',
+            arrive: '20:10h',
+            duration: '1h 20m cena',
             title: '🍽️ Cena en Noja o en Casa de Postas',
             detail: 'Bar Las Gaviotas, Café Cantábrico o Bar de Tapas Noja (llamar antes), o cena tranquila en casa a 10 min.',
             maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
@@ -28123,13 +28238,21 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd3_salida',
             time: '08:45 – 09:00',
+            depart: '08:45h (Casa)',
+            travel: '15 min coche (13 km)',
+            arrive: '09:00h',
+            duration: '15 min viaje',
             title: '🚗 Salida Casa de Postas ➔ Santoña',
-            detail: 'Solo 15 min de trayecto desde Meruelo.',
+            detail: 'Solo 15 min de trayecto desde Meruelo hasta el centro de Santoña.',
             maps: 'La Cañuta, Santoña, Cantabria'
           },
           {
             id: 'd3_santona',
             time: '09:00 – 10:00',
+            depart: '09:00h (Santoña)',
+            travel: '2 min a pie',
+            arrive: '09:00h',
+            duration: '1h 00m',
             title: '☕ Desayuno en Santoña (La Cañuta) + paseo y anchoas',
             detail: 'La Cañuta abre 08:30h (junto a Pza. San Antonio). Paseo marítimo, Fuerte de San Martín y compra de anchoas en obrador.',
             maps: 'La Cañuta Panadería, Santoña, Cantabria',
@@ -28139,20 +28262,32 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd3_laredo',
             time: '10:15 – 10:55',
+            depart: '10:00h (Santoña)',
+            travel: '15 min coche (15 km)',
+            arrive: '10:15h',
+            duration: '40 min',
             title: '🏴‍☠️ Laredo: Túnel de La Atalaya y Puebla Vieja',
-            detail: 'A 15 min de Santoña bordeando la ría. Aparcar junto a la Puebla Vieja · 0 €.',
+            detail: 'Bordeando la ría desde Santoña. Aparcar junto a la Puebla Vieja · 0 €.',
             maps: 'Túnel de La Atalaya, Laredo, Cantabria'
           },
           {
             id: 'd3_camino_santander',
             time: '11:00 – 11:45',
+            depart: '11:00h (Laredo)',
+            travel: '45 min coche (48 km · A-8)',
+            arrive: '11:45h',
+            duration: '45 min viaje',
             title: '🚗 A-8 directa Laredo ➔ Santander (La Magdalena)',
-            detail: '40–45 min por autovía A-8 (0 € peajes) hasta la Península de La Magdalena.',
+            detail: 'Directos por autovía A-8 (0 € peajes) hasta el parking de la Península de La Magdalena.',
             maps: 'Península de La Magdalena, Santander'
           },
           {
             id: 'd3_magdalena',
-            time: '11:45 – 13:35',
+            time: '11:50 – 13:35',
+            depart: '11:45h (parking)',
+            travel: '5 min a pie',
+            arrive: '11:50h',
+            duration: '1h 45m',
             title: '🐧 Península de La Magdalena + Sardinero (0 €)',
             detail: '¡Clavado para ver comer a los pingüinos (12:00h) y focas (12:15h)! 3 Carabelas piratas, parque infantil y paseo Sardinero.',
             maps: 'Parque Marino de La Magdalena, Santander'
@@ -28160,6 +28295,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd3_comida',
             time: '13:45 – 15:15',
+            depart: '13:35h (Magdalena)',
+            travel: '10 min coche (5 km)',
+            arrive: '13:45h',
+            duration: '1h 30m',
             title: '🍽️ Comida a pie en Barrio Pesquero',
             detail: 'Los Peñucas (menú marinero ~21–25 €), La Nueva Gaviota o El Muelle. Conviene reservar.',
             maps: 'Restaurante Los Peñucas, Barrio Pesquero, Santander'
@@ -28167,13 +28306,21 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd3_funicular',
             time: '15:30 – 17:00',
+            depart: '15:15h (B. Pesquero)',
+            travel: '15 min a pie / 7 min coche',
+            arrive: '15:30h',
+            duration: '1h 30m',
             title: '🚠 Funicular del Río de la Pila (0 €) + Bahía y Centro Botín',
             detail: 'Funicular gratuito (06:00–24:00h) con mirador panorámico para Marco + paseo llano por Jardines de Pereda y Centro Botín.',
             maps: 'Funicular del Río de la Pila, Santander'
           },
           {
             id: 'd3_navidad',
-            time: '17:00 – 19:00',
+            time: '17:05 – 19:00',
+            depart: '17:00h (Centro Botín)',
+            travel: '4 min a pie',
+            arrive: '17:05h',
+            duration: '1h 55m',
             title: '🎄 Navidad en Santander Centro',
             detail: 'Encendido de luces (~17:50h), tobogán de trineos, pista de hielo, tiovivo y mercado navideño en Plaza Porticada.',
             maps: 'Plaza Porticada, Santander'
@@ -28181,6 +28328,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd3_lierganes',
             time: '19:25 – 20:30',
+            depart: '19:00h (Santander)',
+            travel: '25 min coche (25 km)',
+            arrive: '19:25h',
+            duration: '1h 05m',
             title: '🌉 Liérganes iluminado + chocolate con churros',
             detail: 'Puente Mayor iluminado, estatua del Hombre Pez y chocolate con churros (Las Hijas del Pez o Boulevard 8).',
             maps: 'Puente Mayor de Liérganes, Cantabria'
@@ -28188,6 +28339,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd3_casa',
             time: '20:50',
+            depart: '20:30h (Liérganes)',
+            travel: '20 min coche (18 km)',
+            arrive: '20:50h',
+            duration: 'Cena y descanso',
             title: '🏡 Vuelta y cena tranquila en Casa de Postas',
             detail: '20 min desde Liérganes a Meruelo. Preparar maletas para el check-out de mañana.',
             maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
@@ -28204,6 +28359,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd4_checkout',
             time: '08:50 – 09:25',
+            depart: '08:50h (check-out 09:10h)',
+            travel: '15 min coche (16 km)',
+            arrive: '09:25h',
+            duration: '35 min total',
             title: '🧳 Check-out Casa de Postas ➔ Cabárceno',
             detail: 'Cargar maletas en el Volvo XC60 y salida hacia Cabárceno (a solo 15 min de Meruelo).',
             maps: 'Parque de la Naturaleza de Cabárceno, Obregón, Cantabria'
@@ -28211,20 +28370,32 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd4_safari',
             time: '09:30 – 12:00',
+            depart: '09:25h (entrada)',
+            travel: '5 min acceso recinto',
+            arrive: '09:30h',
+            duration: '2h 30m',
             title: '🐘 Safari en Volvo XC60 por Cabárceno',
             detail: 'Elefantes, osos pardos, jirafas, gorilas, tigres y Mirador de Rubí (entradas online recomendadas).',
             maps: 'Parque de la Naturaleza de Cabárceno, Cantabria'
           },
           {
             id: 'd4_teleferico',
-            time: '12:00 – 14:15',
+            time: '12:05 – 14:15',
+            depart: '12:00h (recinto)',
+            travel: '5 min coche interior',
+            arrive: '12:05h',
+            duration: '2h 10m',
             title: '🚠 Teleférico gratis + 🦭 Leones Marinos y Rapaces',
             detail: 'Teleférico panorámico incluido en la entrada + exhibiciones de leones marinos y aves rapaces.',
             maps: 'Teleférico Cabárceno, Cantabria'
           },
           {
             id: 'd4_comida',
-            time: '14:15 – 15:35',
+            time: '14:20 – 15:35',
+            depart: '14:15h (Leones Marinos)',
+            travel: '2–5 min',
+            arrive: '14:20h',
+            duration: '1h 15m',
             title: '🍲 Comida en Cabárceno (o salida Obregón)',
             detail: 'Restaurante Los Osos, Cafetería La Mina (junto a Leones Marinos) o Taberna La Mina en Obregón al salir.',
             maps: 'Restaurante Los Osos, Cabárceno, Cantabria'
@@ -28232,6 +28403,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           {
             id: 'd4_vuelta',
             time: '15:45 – 19:45',
+            depart: '15:45h (Cabárceno)',
+            travel: '4h 00m (3h 45m + parada · 375 km)',
+            arrive: '19:45h (Quer)',
+            duration: '4h 00m vuelta',
             title: '🚗 Regreso directo por A-67 y A-1 a Quer',
             detail: '375 km · 0 € peajes · parada corta de descanso en Aguilar de Campoo. ¡Fin del viaje!',
             maps: 'Quer, Guadalajara'
@@ -28339,13 +28514,19 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           ? `<a class="btn-live-maps" href="tel:${nextStop.phone}" onclick="event.stopPropagation()">📞 ${nextStop.phoneLabel || 'Llamar'}</a>`
           : '';
         const afterLine = afterNextStop
-          ? `<div style="margin-top:6px; font-size:0.76rem; color:#A7F3D0; font-weight:700;">⏭️ Después (${afterNextStop.time}): ${afterNextStop.title}</div>`
+          ? `<div style="margin-top:6px; font-size:0.76rem; color:#A7F3D0; font-weight:700;">⏭️ Después · Salir ${afterNextStop.depart} (${afterNextStop.travel}) ➔ ${afterNextStop.title}</div>`
           : `<div style="margin-top:6px; font-size:0.76rem; color:#A7F3D0; font-weight:700;">🏁 Última parada del ${currentDayObj.shortLabel}</div>`;
         nextBoxHTML = `
           <div class="live-next-box">
-            <div style="flex:1; min-width:220px;">
+            <div style="flex:1; min-width:240px;">
               <div class="live-next-eyebrow">▶️ SIGUIENTE PARADA · ${currentDayObj.shortLabel.toUpperCase()} · ${nextStop.time}</div>
               <div class="live-next-title">${nextStop.title}</div>
+              <div class="live-next-timing-grid">
+                <div class="live-next-timing-chip"><span class="live-timing-label">🚦 Salida</span><span class="live-timing-val">${nextStop.depart}</span></div>
+                <div class="live-next-timing-chip"><span class="live-timing-label">🚗 En llegar</span><span class="live-timing-val">${nextStop.travel}</span></div>
+                <div class="live-next-timing-chip"><span class="live-timing-label">📍 Llegada</span><span class="live-timing-val">${nextStop.arrive}</span></div>
+                <div class="live-next-timing-chip"><span class="live-timing-label">⏱️ Duración</span><span class="live-timing-val">${nextStop.duration}</span></div>
+              </div>
               <p class="live-next-note">${nextStop.detail}</p>
               ${afterLine}
             </div>
@@ -28409,6 +28590,12 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
                     ${statusPill}
                   </div>
                   <div class="live-stop-title">${s.title}</div>
+                  <div class="live-timing-grid">
+                    <div class="live-timing-chip"><span class="live-timing-label">🚦 Salida</span><span class="live-timing-val">${s.depart}</span></div>
+                    <div class="live-timing-chip"><span class="live-timing-label">🚗 En llegar</span><span class="live-timing-val">${s.travel}</span></div>
+                    <div class="live-timing-chip"><span class="live-timing-label">📍 Llegada</span><span class="live-timing-val">${s.arrive}</span></div>
+                    <div class="live-timing-chip"><span class="live-timing-label">⏱️ Duración</span><span class="live-timing-val">${s.duration}</span></div>
+                  </div>
                   <div class="live-stop-detail">${s.detail}</div>
                   <div class="live-stop-actions">
                     <a class="live-mini-link maps-link" href="${mapsUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">📍 Abrir en Google Maps</a>

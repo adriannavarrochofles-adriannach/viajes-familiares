@@ -2296,3 +2296,11 @@ DETALLE DE LAS MEJORAS APLICADAS:
   * **Tarjeta destacada «▶️ SIGUIENTE PARADA»** con hora, detalle práctico, avance de la parada posterior (`⏭️ Después`), botón rápido **«✅ Marcar como hecha»**, enlace directo a **📍 Google Maps** y llamadas directas (`tel:`) donde aplica (*Posada El Puente* y *La Cañuta*).
   * **Checklist táctil** con hora real de completado, barra de progreso global (`X/30`), filtro de *Ver solo pendientes* y reinicio por día.
   * Actualizada la tarjeta de Cantabria en `#tab-overview` al puesto #1 con distintivo **«✅ VIAJE ACEPTADO · 5 al 8 Dic 2026»** y datos reales de **Casa de Postas (Meruelo)**.
+
+### [2026-12-05 12:17] - CANTABRIA - AÑADIDOS 4 INDICADORES DE TIEMPO EN CADA PARADA DEL CHECKLIST EN RUTA
+- **Mejora solicitada por Adrián**: En las **30 paradas** del Planificador En Ruta (`CANTABRIA_LIVE_DAYS` en `index.html`) y en la tarjeta destacada `▶️ SIGUIENTE PARADA` se muestra ahora una cuadrícula de 4 fichas claras:
+  * **🚦 Salida** (a qué hora salir del punto anterior)
+  * **🚗 En llegar** (tiempo de trayecto y kilómetros en coche/a pie/tranvía)
+  * **📍 Llegada** (hora exacta de llegada a la parada)
+  * **⏱️ Duración** (tiempo que dura la parada/visita/comida)
+- En el avance `⏭️ Después` también aparece a qué hora hay que salir y cuánto se tarda en llegar a la siguiente parada.

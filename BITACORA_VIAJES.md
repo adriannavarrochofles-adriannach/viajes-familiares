@@ -2313,3 +2313,9 @@ DETALLE DE LAS MEJORAS APLICADAS:
   4. **18:15 – 19:50h | Poblado Navideño de Cartes** (Salida 17:55h · 20 min / 14 km · 1h 35m).
   5. **19:50 – 20:35h | Cena en Cartes o Check-in en Casa de Postas** (45 min / 55 km).
 - Actualizados checklist interactivo (`CANTABRIA_LIVE_DAYS`), timeline, comidas (bocata Secuoyas), alerta de Altamira y mapas en `index.html`.
+
+### [2026-12-05 12:34] - CANTABRIA - AUDITORÍA Y CORRECCIÓN DE TIEMPOS Y HORARIOS REALES EN DÍAS 2, 3 Y 4
+- **Fallos detectados y corregidos en `index.html` (Checklist En Ruta + Timeline + Km)**:
+  * **Día 2 (Dom 6 · Bilbao):** Eliminado solape de 15 min al volver desde Doña Casilda al Parking Arenal/Ribera (salida del parque a las **16:00h**, 20 min hasta el coche para salir en ruta a las **16:20h** hacia Castro-Urdiales). Añadida nota de que en domingo los gastrobares del Mercado de la Ribera abren a las **11:00h**. Verificados abiertos en domingo El Globo (12:00h), La Olla (11:00h), Zurekin (10:00h), Café Iruña y Funicular de Artxanda (08:15–22:00h, Marco <6a gratis).
+  * **Día 3 (Lun 7 · Santoña/Laredo/Santander/Liérganes):** Verificados abiertos en lunes *La Cañuta* (08:30h), *Los Peñucas* (13:00–16:00h, cierra miércoles) y *Las Hijas del Pez* (hasta 21:00h, cierra jueves). Añadidos botones de llamada directa (`942 22 94 45` y `942 52 82 40`) en el checklist.
+  * **Día 4 (Mar 8 · Cabárceno):** Corregida distancia real desde **Casa de Postas (Meruelo)** a Cabárceno: **25 min / 27 km** (antes figuraban 15 min / 16 km de Solares). Adelantada salida de casa a las **09:00h** (check-out 08:35–09:00h) para llegar a las **09:25h** antes de la apertura (09:30h). Confirmados horarios de puente: taquillas **09:30–18:00h** y telecabina **09:45–17:45h**.

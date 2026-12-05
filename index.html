@@ -5289,13 +5289,326 @@
     .live-next-timing-chip .live-timing-val {
       color: #FFFFFF;
     }
+    /* APARCAMIENTO MÁS CERCANO EN CADA PARADA */
+    .live-parking-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+      padding: 6px 9px;
+      border-radius: 8px;
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      font-size: 0.76rem;
+      color: #1E3A8A;
+      line-height: 1.35;
+    }
+    .live-parking-text {
+      flex: 1;
+      min-width: 170px;
+    }
+    .live-parking-text strong {
+      color: #1D4ED8;
+    }
+    .live-next-parking-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: rgba(59, 130, 246, 0.18);
+      border: 1px solid rgba(147, 197, 253, 0.45);
+      font-size: 0.78rem;
+      color: #DBEAFE;
+      line-height: 1.35;
+    }
+    .live-next-parking-bar strong {
+      color: #93C5FD;
+    }
+    .live-mini-link.parking-link {
+      background: #1D4ED8;
+      border-color: #1E40AF;
+      color: #FFFFFF;
+    }
+    .live-mini-link.parking-link:hover {
+      background: #1E40AF;
+    }
+    .btn-live-parking {
+      background: #2563EB;
+      color: #FFFFFF;
+      border: 1px solid #60A5FA;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      text-decoration: none;
+    }
+    .btn-live-parking:hover { background: #1D4ED8; }
+
+    /* SEPARADOR EN BARRA SUPERIOR DE NAVEGACIÓN */
+    .nav-sep {
+      display: inline-flex;
+      align-items: center;
+      padding: 0 6px;
+      margin: 0 2px;
+      border-left: 1.5px solid rgba(148, 163, 184, 0.35);
+      height: 26px;
+      user-select: none;
+    }
+    .nav-sep span {
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.8px;
+      color: #94A3B8;
+      text-transform: uppercase;
+      padding-left: 6px;
+    }
+
+    /* HUB DEDICADO DEL PLANIFICADOR (#tab-planificador) */
+    .hero-planificador {
+      background: linear-gradient(135deg, #064E3B 0%, #0F172A 60%, #1E293B 100%);
+      border-bottom: 3px solid #10B981;
+    }
+    .planner-section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 6px 0 12px 0;
+    }
+    .planner-section-title {
+      font-size: 0.92rem;
+      font-weight: 900;
+      color: #0F172A;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin: 0;
+    }
+    .planner-section-sub {
+      font-size: 0.78rem;
+      color: #64748B;
+      font-weight: 600;
+    }
+    .planner-trips-selector-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .planner-trip-pill-card {
+      background: #FFFFFF;
+      border: 2px solid #E2E8F0;
+      border-radius: 15px;
+      padding: 13px 14px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      text-align: left;
+      position: relative;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+    }
+    .planner-trip-pill-card:hover {
+      border-color: #94A3B8;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.09);
+    }
+    .planner-trip-pill-card.is-accepted {
+      border-color: #10B981;
+      background: linear-gradient(135deg, #ECFDF5 0%, #FFFFFF 75%);
+    }
+    .planner-trip-pill-card.is-selected {
+      border-color: #059669;
+      box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.22), 0 8px 20px rgba(5, 150, 105, 0.14);
+      background: linear-gradient(135deg, #ECFDF5 0%, #FFFFFF 80%);
+    }
+    .planner-trip-pill-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+    }
+    .planner-trip-status-tag {
+      font-size: 0.66rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+    .tag-accepted { background: #059669; color: #FFFFFF; }
+    .tag-proposal { background: #F1F5F9; color: #475569; }
+    .tag-realizado { background: #FEF3C7; color: #92400E; }
+    .planner-trip-pill-name {
+      font-size: 0.96rem;
+      font-weight: 900;
+      color: #0F172A;
+      line-height: 1.25;
+    }
+    .planner-trip-pill-dates {
+      font-size: 0.76rem;
+      color: #64748B;
+      font-weight: 600;
+    }
+    .planner-trip-mini-progress {
+      width: 100%;
+      height: 6px;
+      background: #E2E8F0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .planner-trip-mini-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #10B981, #059669);
+      border-radius: 999px;
+      transition: width 0.2s ease;
+    }
+    .planner-trip-pill-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.73rem;
+      font-weight: 800;
+      color: #047857;
+    }
+    .planner-stage-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 18px 0 14px 0;
+    }
+    .planner-stage-divider::before,
+    .planner-stage-divider::after {
+      content: '';
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #CBD5E1, transparent);
+    }
+    .planner-stage-divider span {
+      background: #0F172A;
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 5px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    /* BANNER COMPACTO EN PORTADA Y PUENTE DESDE CADA GUÍA DE VIAJE */
+    .overview-planner-banner {
+      background: linear-gradient(135deg, #064E3B 0%, #0F172A 100%);
+      border: 2px solid #10B981;
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+      color: #FFFFFF;
+      box-shadow: 0 10px 26px rgba(5, 150, 105, 0.22);
+    }
+    .overview-planner-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .overview-planner-next {
+      margin-top: 12px;
+      padding: 10px 13px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(110, 231, 183, 0.28);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.84rem;
+    }
+    .trip-planner-bridge-bar {
+      background: linear-gradient(135deg, #ECFDF5 0%, #F0F9FF 100%);
+      border: 2px solid #10B981;
+      border-radius: 15px;
+      padding: 13px 16px;
+      margin-bottom: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.1);
+    }
+    .trip-card-quick-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .btn-card-open-checks {
+      background: #ECFDF5;
+      color: #047857;
+      border: 1.5px solid #10B981;
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.15s ease;
+    }
+    .btn-card-open-checks:hover {
+      background: #059669;
+      color: #FFFFFF;
+    }
+    .overview-section-separator {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 26px 0 14px 0;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #E2E8F0;
+    }
+    .overview-section-separator h2 {
+      margin: 0;
+      font-size: 1.12rem;
+      font-weight: 900;
+      color: #0F172A;
+    }
+    .overview-section-separator span {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #64748B;
+    }
     @media (max-width: 640px) {
       .live-route-card { padding: 14px 13px; }
       .live-route-title { font-size: 1.08rem; }
       .live-day-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .live-timing-grid, .live-next-timing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .live-next-actions { width: 100%; }
-      .btn-live-primary, .btn-live-maps { flex: 1; justify-content: center; }
+      .btn-live-primary, .btn-live-maps, .btn-live-parking { flex: 1; justify-content: center; }
+      .planner-trips-selector-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+      .planner-trip-pill-card { padding: 10px 11px; }
+      .planner-trip-pill-name { font-size: 0.86rem; }
+      .overview-planner-banner { padding: 14px 14px; }
     }
 
   </style>
@@ -5309,20 +5622,22 @@
 </div>
 <nav style="display: flex; align-items: center; width: 100%;">
 <ul class="nav-menu">
-<li><button class="nav-btn" data-tab="mis-fotos" onclick="switchTab('mis-fotos')" style="background: rgba(244, 63, 94, 0.15); color: #F43F5E; font-weight: 800; border: 1px dashed #F43F5E;">📸 Mis Fotos</button></li>
 <li><button class="nav-btn active" data-tab="overview" onclick="switchTab('overview')">🏡 Todos los Viajes</button></li>
+<li><button class="nav-btn" data-tab="planificador" onclick="switchTab('planificador')" style="background: rgba(5, 150, 105, 0.22); color: #34D399; font-weight: 800; border: 2px solid #10B981; box-shadow: 0 0 12px rgba(16, 185, 129, 0.35);">🧭 Planificador &amp; Checks</button></li>
+<li><button class="nav-btn" data-tab="calendario" onclick="switchTab('calendario')" style="background: rgba(16, 185, 129, 0.14); color: #10B981; font-weight: 800; border: 1.5px solid #10B981;">📅 Calendario</button></li>
 <li><button class="nav-btn" data-tab="realizados" id="nav-btn-realizados" onclick="openRealizadosView()" style="background: rgba(245, 158, 11, 0.15); color: #F59E0B; font-weight: 800; border: 1px dashed #F59E0B;">🏆 Realizados (<span id="nav-count-realizados">0</span>)</button></li>
-<li><button class="nav-btn" data-tab="calendario" onclick="switchTab('calendario')" style="background: rgba(16, 185, 129, 0.2); color: #10B981; font-weight: 800; border: 2px solid #10B981; box-shadow: 0 0 10px rgba(16, 185, 129, 0.3);">📅 Calendario &amp; Radar de Ahorro</button></li>
-<li><button class="nav-btn" data-tab="asistente" onclick="switchTab('asistente')" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.25) 0%, rgba(168, 85, 247, 0.25) 100%); color: #8B5CF6; font-weight: 800; border: 2px solid #8B5CF6; box-shadow: 0 0 12px rgba(139, 92, 246, 0.35);">🤖 Brújula AI · Gemini</button></li>
+<li><button class="nav-btn" data-tab="mis-fotos" onclick="switchTab('mis-fotos')" style="background: rgba(244, 63, 94, 0.15); color: #F43F5E; font-weight: 800; border: 1px dashed #F43F5E;">📸 Mis Fotos</button></li>
+<li><button class="nav-btn" data-tab="asistente" onclick="switchTab('asistente')" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.25) 0%, rgba(168, 85, 247, 0.25) 100%); color: #8B5CF6; font-weight: 800; border: 1.5px solid #8B5CF6;">🤖 Brújula AI</button></li>
+<li aria-hidden="true" class="nav-sep"><span>Viajes</span></li>
+<li><button class="nav-btn" data-tab="cantabria" onclick="switchTab('cantabria')" style="color: #34D399; font-weight: 800; border: 1px solid rgba(52, 211, 153, 0.5);">✅ Cantabria (En Ruta)</button></li>
+<li><button class="nav-btn" data-tab="italia" onclick="switchTab('italia')">🇮🇹 Venecia &amp; Florencia</button></li>
+<li><button class="nav-btn" data-tab="granada" onclick="switchTab('granada')" style="color: #F87171; font-weight: 700;">🇪🇸 Granada &amp; Sierra Nevada</button></li>
 <li><button class="nav-btn btn-teal" data-tab="sanseb" onclick="switchTab('sanseb')">🌲 San Sebastián (Dic)</button></li>
 <li><button class="nav-btn" data-tab="alsacia" onclick="switchTab('alsacia')" style="color: #F59E0B; font-weight: 700;">🎄 Alsacia (Dic)</button></li>
 <li><button class="nav-btn" data-tab="nuremberg" onclick="switchTab('nuremberg')" style="color: #D97706; font-weight: 700;">🥨 Núremberg (Dic)</button></li>
 <li><button class="nav-btn" data-tab="budapest" onclick="switchTab('budapest')" style="color: #38BDF8; font-weight: 700;">✨ Budapest (Dic)</button></li>
-<li><button class="nav-btn" data-tab="italia" onclick="switchTab('italia')">🇮🇹 Venecia &amp; Florencia</button></li>
 <li><button class="nav-btn btn-indigo" data-tab="rumania" onclick="switchTab('rumania')">❄️ Transilvania (Rumanía)</button></li>
 <li><button class="nav-btn" data-tab="francia" onclick="switchTab('francia')" style="color: #60A5FA; font-weight: 700;">🇫🇷 Carcasona &amp; Sur de Francia</button></li>
-<li><button class="nav-btn" data-tab="granada" onclick="switchTab('granada')" style="color: #F87171; font-weight: 700;">🇪🇸 Granada &amp; Sierra Nevada</button></li>
-<li><button class="nav-btn" data-tab="cantabria" onclick="switchTab('cantabria')" style="color: #34D399; font-weight: 700;">🇪🇸 Cantabria &amp; Picos</button></li>
 <li><button class="nav-btn" data-tab="belgica" onclick="switchTab('belgica')">🇧🇪 Bélgica</button></li>
 <li><button class="nav-btn" data-tab="dinamarca" onclick="switchTab('dinamarca')">🇩🇰 Dinamarca LEGO</button></li>
 <li><button class="nav-btn" data-tab="birmingham" onclick="switchTab('birmingham')">🇬🇧 Birmingham</button></li>
@@ -5530,6 +5845,11 @@
           Explorar Calendario &amp; Simulador ➔
         </button>
 </div>
+<!-- SEPARADOR VISUAL: CATÁLOGO DE VIAJES POR SEPARADO -->
+<div class="overview-section-separator">
+<h2>🗺️ Cada Viaje por Separado</h2>
+<span>Toca un viaje para abrir su guía completa o pulsa <strong>✅ Checks</strong> para ir a su planificador</span>
+</div>
 <!-- BARRA DE FILTRO: VIAJES PENDIENTES VS REALIZADOS -->
 <div class="overview-status-filter-container">
 <div class="status-filter-pills">
@@ -5555,16 +5875,16 @@
 <div class="trip-card-body">
 <span class="trip-tag" style="background:#059669;color:#FFF;">✅ VIAJE ACEPTADO · 5 al 8 Dic 2026</span>
 <h3>Cantabria Familiar: El Soplao, Bilbao, Costa, Santander &amp; Cabárceno</h3>
-<p>Base reservada en <strong>Casa de Postas (San Mamés de Meruelo)</strong>. Cueva El Soplao, Carmona, Secuoyas, Santillana, Cartes, Bilbao completo (6h), Castro, Noja, Santoña, Laredo, Santander, Liérganes y Safari de Cabárceno.</p>
+<p>Base reservada en <strong>Casa de Postas (San Mamés de Meruelo)</strong>. El Soplao, Secuoyas, Altamira, Santillana, Cartes, Bilbao completo (6h), Castro, Noja, Santoña, Laredo, Santander, Liérganes y Safari de Cabárceno.</p>
 <ul class="trip-meta-list">
 <li>👥 <strong>Equipo:</strong> 5 Viajeros (4 Adultos + Marco 4a)</li>
 <li>🚗 <strong>Coche:</strong> Volvo XC60 (~1.150 km · 0 € peajes)</li>
 <li>🏡 <strong>Alojamiento:</strong> ✅ Casa de Postas (366 € / 381 € · 141,30 € pagados)</li>
-<li>🧭 <strong>Planificador:</strong> Checklist interactivo en ruta día a día</li>
+<li>🅿️ <strong>Planificador:</strong> Checks día a día + parkings más cercanos con GPS</li>
 </ul>
 <div class="trip-card-footer">
 <div class="trip-price">~1.042 € <span style="font-size:0.85rem;font-weight:700;color:#059669;">(~208 € / pers)</span></div>
-<button class="btn-portal" style="background:#059669;color:#FFF;">Abrir Ruta en Vivo ➔</button>
+<button class="btn-portal" style="background:#059669;color:#FFF;">📖 Ver Guía ➔</button>
 </div>
 <button class="btn-card-toggle-realizado" id="btn-card-toggle-cantabria" onclick="event.stopPropagation(); toggleTripRealizado('cantabria')" type="button">🏆 Marcar Realizado</button>
 </div>
@@ -21949,6 +22269,23 @@
 </div>
 </div>
 </div>
+<!-- ========================================== -->
+<!-- TAB DEDICADA: PLANIFICADOR Y CHECKS POR VIAJE -->
+<!-- ========================================== -->
+<div class="tab-view" id="tab-planificador">
+<section class="portal-hero hero-planificador">
+<div class="hero-badge" style="background: rgba(16, 185, 129, 0.22); color: #6EE7B7; border: 1px solid #10B981;">
+        🧭 PLANIFICADOR SEPARADO · CADA VIAJE CON SUS CHECKS Y PARKINGS
+      </div>
+<h1 style="font-size: 2.15rem; font-weight: 900; margin-top: 10px; margin-bottom: 10px;">
+        Planificador en Ruta &amp; <span>Checks por Viaje</span>
+      </h1>
+<p class="sub" style="max-width: 760px;">Elige cualquier viaje por separado para ver su itinerario día a día, ir haciendo checks en tu móvil y abrir el <strong>GPS del aparcamiento más cercano</strong> a cada destino.</p>
+</section>
+<div class="container" style="margin-top: 24px;">
+<section id="multi-trip-planner-root"></section>
+</div>
+</div>
 <div id="dynamic-tabs-container"></div>
 <!-- FOOTER -->
 <footer>
@@ -21960,6 +22297,7 @@
 
     const TRIP_TITLES_MAP = {
       'overview': '🧭 Portal de Viajes Familiares · Brújula',
+      'planificador': '✅ Planificador en Ruta y Checks por Viaje · Viajes Brújula',
       'cantabria': '🌲 Viaje a Cantabria (5–8 Dic 2026) · Casa de Postas, El Soplao, Bilbao, Costa & Cabárceno',
       'granada': '❄️ Viaje a Granada & Sierra Nevada (5–8 Dic 2026) · Alhambra, Nieve & Biodomo',
       'sanseb': '🌲 Viaje a San Sebastián, Caserío en Bera & Costa Vasca (5–8 Dic 2026)',
@@ -21983,6 +22321,11 @@
       'inicio': 'overview',
       'todos': 'overview',
       'overview': 'overview',
+      'planificador': 'planificador',
+      'planner': 'planificador',
+      'checks': 'planificador',
+      'en-ruta': 'planificador',
+      'ruta': 'planificador',
       'cantabria': 'cantabria',
       'picos': 'cantabria',
       'cabarceno': 'cantabria',
@@ -22061,6 +22404,8 @@
         renderOutlookPlanner('granada');
       } else if (resolvedTab === 'italia' && typeof setItPax === 'function') {
         setItPax(4);
+      } else if (resolvedTab === 'planificador' && typeof renderMultiTripPlannerHub === 'function') {
+        renderMultiTripPlannerHub();
       }
 
       currentTab = resolvedTab;
@@ -22088,6 +22433,7 @@
       document.querySelectorAll('.app-tab-btn').forEach(btn => btn.classList.remove('active'));
       const bottomTabMap = {
         'overview': 'tab-btn-overview',
+        'planificador': 'tab-btn-planificador',
         'calendario': 'tab-btn-calendario',
         'asistente': 'tab-btn-asistente',
         'mis-fotos': 'tab-btn-fotos'
@@ -28038,9 +28384,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
     });
 
     // =========================================================================
-    // PLANIFICADOR INTERACTIVO EN RUTA · VIAJE ACEPTADO CANTABRIA (5-8 DIC 2026)
+    // PLANIFICADOR INTERACTIVO SEPARADO POR VIAJE + APARCAMIENTOS MÁS CERCANOS
     // =========================================================================
     const CANTABRIA_LIVE_ROUTE_STORAGE_KEY = 'brujula_cantabria_live_route_v1';
+    const MULTI_TRIP_PLANNER_STORAGE_KEY = 'brujula_multi_trip_planner_v1';
 
     const CANTABRIA_LIVE_DAYS = [
       {
@@ -28059,7 +28406,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '30 min margen',
             title: '🚗 Salida Quer ➔ Cueva El Soplao',
             detail: 'A-1 y A-67 (0 € peajes). Parada de café en Aguilar de Campoo. Llegar 30 min antes del turno.',
-            maps: 'Cueva El Soplao, Cantabria'
+            maps: 'Cueva El Soplao, Cantabria',
+            parking: 'Parking Oficial Cueva El Soplao (Gratis · en la misma puerta del centro de visitantes, 1 min a pie)',
+            parkingMaps: 'Parking Cueva El Soplao, Celis, Cantabria'
           },
           {
             id: 'd1_soplao',
@@ -28070,7 +28419,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 15m',
             title: '🚂 Cueva El Soplao (Tren Minero)',
             detail: 'Turno 11:30h · 15 € adulto / 12,50 € niño. Temperatura 12°C dentro (llevar chaqueta).',
-            maps: 'Cueva El Soplao, Celis, Cantabria'
+            maps: 'Cueva El Soplao, Celis, Cantabria',
+            parking: 'Mismo coche en Parking Oficial Cueva El Soplao (Gratis · 0 min)',
+            parkingMaps: 'Parking Cueva El Soplao, Celis, Cantabria'
           },
           {
             id: 'd1_secuoyas',
@@ -28081,7 +28432,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 35m',
             title: '🌲 Bosque de Secuoyas + 🥪 Comida de bocata allí',
             detail: 'Pasarelas llanas entre secuoyas gigantes de 40 m y comida tranquila de bocata en el bosque (0 €). Perfecto para Marco.',
-            maps: 'Bosque de Secuoyas del Monte Cabezón, Cantabria'
+            maps: 'Bosque de Secuoyas del Monte Cabezón, Cantabria',
+            parking: 'Parking del Bosque de Secuoyas en CA-135 (Gratis · pegado al inicio de las pasarelas, 1 min a pie)',
+            parkingMaps: 'Parking Bosque de Secuoyas del Monte Cabezón, Cantabria'
           },
           {
             id: 'd1_altamira',
@@ -28091,8 +28444,12 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             arrive: '15:00h',
             duration: '1h 30m',
             title: '🦬 Museo y Neocueva de Altamira (¡Gratis sáb tarde!)',
-            detail: 'Entrada 100% GRATUITA sábados desde las 14:00h (solo en taquilla · último acceso 17:30h · 18°C techado).',
-            maps: 'Museo Nacional y Centro de Investigación de Altamira, Santillana del Mar'
+            detail: 'Entrada 100% GRATUITA sábados desde las 14:00h (solo en taquilla · último acceso 17:30h · 18°C techado). Zonas verdes exteriores y cafetería en el recinto.',
+            maps: 'Museo Nacional y Centro de Investigación de Altamira, Santillana del Mar',
+            phone: '942818005',
+            phoneLabel: 'Museo Altamira',
+            parking: 'Parking interior del Museo de Altamira (Gratis y vigilado · 200 plazas · 2 min a pie a taquilla)',
+            parkingMaps: 'Parking Museo Nacional de Altamira, Santillana del Mar'
           },
           {
             id: 'd1_santillana',
@@ -28103,7 +28460,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 20m',
             title: '🏰 Santillana del Mar con calma',
             detail: 'Colegiata, calles empedradas, merienda de sobaos/quesada y encendido de luces al anochecer (~17:50h).',
-            maps: 'Santillana del Mar, Cantabria'
+            maps: 'Santillana del Mar, Cantabria',
+            parking: 'Aparcamiento de la Plaza del Rey (El más cercano al casco: 2–3 min a pie · 500 m a la Colegiata · ORA/Telpark · Plan B gratis: C/ Castío Le Dorat)',
+            parkingMaps: 'Aparcamiento de la Plaza del Rey, Santillana del Mar'
           },
           {
             id: 'd1_cartes',
@@ -28114,7 +28473,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 35m',
             title: '🎄 Poblado Navideño de Cartes',
             detail: 'Árbol gigante de 65 m, Casa de Papá Noel para Marco, mercado navideño y churros (0 €).',
-            maps: 'Cartes, Cantabria'
+            maps: 'Cartes, Cantabria',
+            parking: 'Parking gratuito junto al Parque El Ansar (C/ Camino Real, 74A) o inmediaciones del Torreón (Gratis · 2–4 min a pie del Árbol)',
+            parkingMaps: 'Parque El Ansar, Calle Camino Real, Cartes, Cantabria'
           },
           {
             id: 'd1_casa',
@@ -28125,7 +28486,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: 'Check-in / Cena',
             title: '🏡 Cena en Cartes o Check-in en Casa de Postas',
             detail: 'Cena en Cartes (La Plaza, Corocotta o La Bolera) o llegada directa a Casa de Postas (San Mamés de Meruelo · restan 239,70 € / 224,70 €).',
-            maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
+            maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria',
+            parking: 'Aparcamiento en la misma puerta de Casa de Postas (Gratis · San Mamés de Meruelo)',
+            parkingMaps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
           }
         ]
       },
@@ -28144,8 +28507,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             arrive: '10:00h',
             duration: '1h 00m viaje',
             title: '🚗 Salida directos Casa de Postas ➔ Bilbao',
-            detail: 'Directos por A-8 (0 € peajes, sin Supersur). Un solo parking: Arenal o Mercado de la Ribera (~10 €).',
-            maps: 'Parking El Arenal, Bilbao'
+            detail: 'Directos por A-8 (0 € peajes, sin Supersur). Dejar el Volvo XC60 en un único parking céntrico todo el día.',
+            maps: 'Parking El Arenal, Bilbao',
+            parking: 'Parking Público El Arenal (Cubierto 24h · a 2 min de Plaza Nueva y 1 min del tranvía Arriaga · Plan B: Parking Mercado de la Ribera)',
+            parkingMaps: 'Parking El Arenal, Bilbao'
           },
           {
             id: 'd2_cascoviejo',
@@ -28156,7 +28521,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 55m',
             title: '☕ Desayuno + 🏛️ Casco Viejo de Bilbao',
             detail: 'Desayuno en Casco Viejo / Café Iruña, Siete Calles, Plaza Nueva, Catedral y Teatro Arriaga. Nota: gastrobares del Mercado de la Ribera abren a las 11:00h en domingo.',
-            maps: 'Plaza Nueva, Bilbao'
+            maps: 'Plaza Nueva, Bilbao',
+            parking: 'Sin mover el coche · sigue en Parking El Arenal (a 2–3 min andando)',
+            parkingMaps: 'Parking El Arenal, Bilbao'
           },
           {
             id: 'd2_guggenheim',
@@ -28167,7 +28534,8 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 35m',
             title: '🚋 Tranvía al Guggenheim + 🚠 Funicular de Artxanda',
             detail: 'Puppy, araña «Mamá», zona infantil frente al museo y subida al Funicular de Artxanda (abierto dom 08:15–22:00 · 6 € i/v ad · Marco <6 años gratis).',
-            maps: 'Museo Guggenheim Bilbao'
+            maps: 'Museo Guggenheim Bilbao',
+            parking: 'Sin mover el coche · ir en tranvía desde parada Arriaga (1 min del Parking El Arenal)'
           },
           {
             id: 'd2_pintxos',
@@ -28178,7 +28546,8 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 20m',
             title: '🍽️ Pintxos en C/ Diputación (abiertos en domingo)',
             detail: 'El Globo (txangurro · abre 12:00h), La Olla (11:00h), Zurekin (10:00h) o Café Iruña (~15–18 €/ad).',
-            maps: 'Bar El Globo, Calle Diputación 8, Bilbao'
+            maps: 'Bar El Globo, Calle Diputación 8, Bilbao',
+            parking: 'Sin mover el coche · todo a pie por el centro de Bilbao'
           },
           {
             id: 'd2_casilda',
@@ -28188,8 +28557,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             arrive: '15:25h',
             duration: '35 min + 20m al parking',
             title: '🌳 Parque de Doña Casilda y vuelta al parking',
-            detail: 'Patos y columpios para Marco hasta las 16:00h. Salir a las 16:00h (15–20 min en tranvía/pie) para coger el coche a las 16:20h.',
-            maps: 'Parque de Doña Casilda, Bilbao'
+            detail: 'Patos y columpios para Marco hasta las 16:00h. Salir a las 16:00h (15–20 min en tranvía/pie) para recoger el coche a las 16:20h.',
+            maps: 'Parque de Doña Casilda, Bilbao',
+            parking: 'Recoger coche en Parking El Arenal a las 16:20h (vuelta en tranvía desde Euskalduna/Abandoibarra)',
+            parkingMaps: 'Parking El Arenal, Bilbao'
           },
           {
             id: 'd2_castro',
@@ -28200,7 +28571,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 40m',
             title: '🏰 Castro-Urdiales al atardecer',
             detail: 'Castillo-Faro de Santa Ana gratis, atardecer ~17:50h, luces del puerto, tiovivo y mercadillo navideño.',
-            maps: 'Castillo-Faro de Santa Ana, Castro-Urdiales'
+            maps: 'Castillo-Faro de Santa Ana, Castro-Urdiales',
+            parking: 'Parking Saba Amestoy (Paseo Marítimo · 24h · pegado al puerto y a 3–4 min / 340 m del Castillo · Plan B gratis: Parking Castillo de Santa Ana)',
+            parkingMaps: 'Parking Saba Amestoy, Castro-Urdiales'
           },
           {
             id: 'd2_noja',
@@ -28211,7 +28584,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '50 min',
             title: '🎄 Aldea Navideña de Noja',
             detail: 'Paseo navideño en Noja, a solo 10 min de Casa de Postas.',
-            maps: 'Plaza de la Villa, Noja, Cantabria'
+            maps: 'Plaza de la Villa, Noja, Cantabria',
+            parking: 'Parking Plaza de la Villa (Telpark · subterráneo justo debajo de la Aldea Navideña, 0 min a pie)',
+            parkingMaps: 'Parking Plaza de la Villa, Noja, Cantabria'
           },
           {
             id: 'd2_cena',
@@ -28222,7 +28597,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 20m cena',
             title: '🍽️ Cena en Noja o en Casa de Postas',
             detail: 'Bar Las Gaviotas, Café Cantábrico o Bar de Tapas Noja (llamar antes), o cena tranquila en casa a 10 min.',
-            maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
+            maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria',
+            parking: 'Aparcamiento en la puerta de Casa de Postas (Gratis · San Mamés de Meruelo)',
+            parkingMaps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
           }
         ]
       },
@@ -28242,7 +28619,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '15 min viaje',
             title: '🚗 Salida Casa de Postas ➔ Santoña',
             detail: 'Solo 15 min de trayecto desde Meruelo hasta el centro de Santoña.',
-            maps: 'La Cañuta, Santoña, Cantabria'
+            maps: 'La Cañuta, Santoña, Cantabria',
+            parking: 'Parking Gratuito Calle Virgen del Puerto, 5A (Gratis · a 3–4 min a pie de Plaza San Antonio y La Cañuta · Plan B: Parking Puerto Deportivo)',
+            parkingMaps: 'Parking Santoña gratuito, Calle Virgen del Puerto 5A, Santoña'
           },
           {
             id: 'd3_santona',
@@ -28255,7 +28634,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             detail: 'La Cañuta abre lunes 08:30h (junto a Pza. San Antonio). Paseo marítimo, Fuerte de San Martín y compra de anchoas en obrador.',
             maps: 'La Cañuta Panadería, Santoña, Cantabria',
             phone: '942131468',
-            phoneLabel: 'La Cañuta'
+            phoneLabel: 'La Cañuta',
+            parking: 'Mismo coche en Parking C/ Virgen del Puerto, 5A (Gratis · 3 min a pie)',
+            parkingMaps: 'Parking Santoña gratuito, Calle Virgen del Puerto 5A, Santoña'
           },
           {
             id: 'd3_laredo',
@@ -28265,8 +28646,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             arrive: '10:15h',
             duration: '40 min',
             title: '🏴‍☠️ Laredo: Túnel de La Atalaya y Puebla Vieja',
-            detail: 'Bordeando la ría desde Santoña. Aparcar junto a la Puebla Vieja · 0 €.',
-            maps: 'Túnel de La Atalaya, Laredo, Cantabria'
+            detail: 'Bordeando la ría desde Santoña. Paseo por el Túnel de La Atalaya y la Puebla Vieja · 0 €.',
+            maps: 'Túnel de La Atalaya, Laredo, Cantabria',
+            parking: 'Parking Gratuito del Puerto / Puebla Vieja (~200 plazas gratis · a 3–5 min a pie del Túnel de La Atalaya · alternativa: C/ Fuente Fresnedo)',
+            parkingMaps: 'Parking Puerto de Laredo, Puebla Vieja, Laredo'
           },
           {
             id: 'd3_camino_santander',
@@ -28276,8 +28659,10 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             arrive: '11:45h',
             duration: '45 min viaje',
             title: '🚗 A-8 directa Laredo ➔ Santander (La Magdalena)',
-            detail: 'Directos por autovía A-8 (0 € peajes) hasta el parking de la Península de La Magdalena.',
-            maps: 'Península de La Magdalena, Santander'
+            detail: 'Directos por autovía A-8 (0 € peajes) hasta el parking junto a la entrada de la Península de La Magdalena.',
+            maps: 'Península de La Magdalena, Santander',
+            parking: 'Parking Público Avda. de la Magdalena, 3 / Playa del Camello (Gratis · el más cercano a la entrada de la Península, 5–7 min a pie)',
+            parkingMaps: 'Parking público Avenida de la Magdalena 3, Santander'
           },
           {
             id: 'd3_magdalena',
@@ -28288,7 +28673,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 45m',
             title: '🐧 Península de La Magdalena + Sardinero (0 €)',
             detail: '¡Clavado para ver comer a los pingüinos (12:00h) y focas (12:15h)! 3 Carabelas piratas, parque infantil y paseo Sardinero.',
-            maps: 'Parque Marino de La Magdalena, Santander'
+            maps: 'Parque Marino de La Magdalena, Santander',
+            parking: 'Sin mover el coche · en Parking Avda. de la Magdalena, 3 (Gratis)',
+            parkingMaps: 'Parking público Avenida de la Magdalena 3, Santander'
           },
           {
             id: 'd3_comida',
@@ -28297,22 +28684,26 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             travel: '10 min coche (5 km)',
             arrive: '13:45h',
             duration: '1h 30m',
-            title: '🍽️ Comida a pie en Barrio Pesquero (Los Peñucas)',
+            title: '🍽️ Comida en Barrio Pesquero (Los Peñucas)',
             detail: 'Los Peñucas (abierto lunes 13:00–16:00h · menú marinero ~21–25 €), La Nueva Gaviota o El Muelle. Reservar antes.',
             maps: 'Restaurante Los Peñucas, Barrio Pesquero, Santander',
             phone: '942229445',
-            phoneLabel: 'Los Peñucas'
+            phoneLabel: 'Los Peñucas',
+            parking: 'Parking gratuito Explanada Barrio Pesquero / Zona Varadero (Gratis · 2–3 min a pie de Los Peñucas · ojo no aparcar en plazas de residentes)',
+            parkingMaps: 'Parking Barrio Pesquero, Santander'
           },
           {
             id: 'd3_funicular',
             time: '15:30 – 17:00',
             depart: '15:15h (B. Pesquero)',
-            travel: '15 min a pie / 7 min coche',
+            travel: '7 min coche / 15 min a pie',
             arrive: '15:30h',
             duration: '1h 30m',
             title: '🚠 Funicular del Río de la Pila (0 €) + Bahía y Centro Botín',
             detail: 'Funicular gratuito (06:00–24:00h) con mirador panorámico para Marco + paseo llano por Jardines de Pereda y Centro Botín.',
-            maps: 'Funicular del Río de la Pila, Santander'
+            maps: 'Funicular del Río de la Pila, Santander',
+            parking: 'Parking Indigo Alfonso XIII – Centro Botín (Plaza Alfonso XIII, 5 · Cubierto 24h · a 1 min del Centro Botín y Plaza Porticada, 6 min del Funicular)',
+            parkingMaps: 'Parking Indigo Alfonso XIII, Plaza Alfonso XIII 5, Santander'
           },
           {
             id: 'd3_navidad',
@@ -28323,7 +28714,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 55m',
             title: '🎄 Navidad en Santander Centro',
             detail: 'Encendido de luces (~17:50h), tobogán de trineos, pista de hielo, tiovivo y mercado navideño en Plaza Porticada.',
-            maps: 'Plaza Porticada, Santander'
+            maps: 'Plaza Porticada, Santander',
+            parking: 'Sin mover el coche · Parking Indigo Alfonso XIII está a 1 min a pie de Plaza Porticada',
+            parkingMaps: 'Parking Indigo Alfonso XIII, Plaza Alfonso XIII 5, Santander'
           },
           {
             id: 'd3_lierganes',
@@ -28336,7 +28729,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             detail: 'Puente Mayor iluminado, estatua del Hombre Pez y chocolate con churros en Las Hijas del Pez (abierto lunes hasta 21:00h) o Boulevard 8.',
             maps: 'Puente Mayor de Liérganes, Cantabria',
             phone: '942528240',
-            phoneLabel: 'Las Hijas del Pez'
+            phoneLabel: 'Las Hijas del Pez',
+            parking: 'Parking Disuasorio del Centro – Puente Mayor / Paseo de Velasco (Gratis · ~100 plazas · a 2–3 min a pie del Puente Mayor y Las Hijas del Pez)',
+            parkingMaps: 'Aparcamiento gratuito Paseo de Velasco, Liérganes, Cantabria'
           },
           {
             id: 'd3_casa',
@@ -28347,7 +28742,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: 'Cena y descanso',
             title: '🏡 Vuelta y cena tranquila en Casa de Postas',
             detail: '20 min desde Liérganes a Meruelo. Preparar maletas para salir a las 09:00h mañana.',
-            maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
+            maps: 'Casa de Postas, San Mamés de Meruelo, Cantabria',
+            parking: 'Aparcamiento en la puerta de Casa de Postas (Gratis · San Mamés de Meruelo)',
+            parkingMaps: 'Casa de Postas, San Mamés de Meruelo, Cantabria'
           }
         ]
       },
@@ -28367,7 +28764,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '50 min total',
             title: '🧳 Check-out Casa de Postas ➔ Cabárceno',
             detail: 'Cargar maletas 08:35–09:00h y salir a las 09:00h en punto para llegar 5 min antes de la apertura (09:30h).',
-            maps: 'Parque de la Naturaleza de Cabárceno, Obregón, Cantabria'
+            maps: 'Parque de la Naturaleza de Cabárceno, Obregón, Cantabria',
+            parking: 'Acceso Sur Obregón (Entrada principal de coches · entras con el Volvo XC60 al recinto y aparcas gratis junto a cada animal)',
+            parkingMaps: 'Parque de la Naturaleza de Cabárceno, Acceso Obregón, Cantabria'
           },
           {
             id: 'd4_safari',
@@ -28378,7 +28777,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '2h 30m',
             title: '🐘 Safari en Volvo XC60 por Cabárceno',
             detail: 'Taquillas puente 09:30–18:00h (mejor online). Elefantes, osos pardos, jirafas, gorilas, tigres y Mirador de Rubí.',
-            maps: 'Parque de la Naturaleza de Cabárceno, Cantabria'
+            maps: 'Parque de la Naturaleza de Cabárceno, Cantabria',
+            parking: 'Parkings gratuitos pegados a cada recinto (Elefantes, Osos, Jirafas, Gorilas y Mirador de Rubí)',
+            parkingMaps: 'Parque de la Naturaleza de Cabárceno, Cantabria'
           },
           {
             id: 'd4_teleferico',
@@ -28389,7 +28790,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '2h 10m',
             title: '🚠 Telecabina gratis + 🦅 Aves Rapaces y Leones Marinos',
             detail: 'Telecabina incluida (09:45–17:45h en puente) + demostración de aves rapaces y recinto de leones marinos (confirmar hora de pases en taquilla al entrar).',
-            maps: 'Teleférico Cabárceno, Cantabria'
+            maps: 'Teleférico Cabárceno, Cantabria',
+            parking: 'Parking gratuito junto a la Estación I del Teleférico (zona Elefantes/Lago · 1 min a pie)',
+            parkingMaps: 'Teleférico de Cabárceno, Cantabria'
           },
           {
             id: 'd4_comida',
@@ -28400,7 +28803,9 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             duration: '1h 15m',
             title: '🍲 Comida en Cabárceno (o salida Obregón)',
             detail: 'Restaurante Los Osos, Cafetería La Mina o Taberna La Mina en Obregón al salir (10 min margen para subir al coche).',
-            maps: 'Restaurante Los Osos, Cabárceno, Cantabria'
+            maps: 'Restaurante Los Osos, Cabárceno, Cantabria',
+            parking: 'Parking gratuito en la puerta de Restaurante Los Osos (dentro del parque · 1 min a pie)',
+            parkingMaps: 'Restaurante Los Osos, Cabárceno, Cantabria'
           },
           {
             id: 'd4_vuelta',
@@ -28416,6 +28821,32 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
         ]
       }
     ];
+
+    const PLANNER_TRIPS_CATALOG = [
+      { id: 'cantabria', flag: '🇪🇸', name: 'Cantabria & Bilbao', dates: '5–8 Dic 2026 (4 días)', base: 'Casa de Postas (Meruelo)', status: 'accepted', transport: 'Volvo XC60', mapContext: 'Cantabria España' },
+      { id: 'italia', flag: '🇮🇹', name: 'Italia: Venecia, Florencia & Pisa', dates: '2–5 Ene 2027 (4 días)', base: 'Dream Palace + San Lorenzo Loft', status: 'proposal', transport: 'Avión + Tren Bala', mapContext: 'Italia' },
+      { id: 'granada', flag: '❄️', name: 'Granada & Sierra Nevada', dates: '5–8 Dic 2026 (4 días)', base: 'Apartamento / Carmen Granada', status: 'proposal', transport: 'Volvo XC60', mapContext: 'Granada España' },
+      { id: 'sanseb', flag: '🌲', name: 'San Sebastián & Costa Vasca', dates: '5–8 Dic 2026 (4 días)', base: 'Caserío en Bera de Bidasoa', status: 'proposal', transport: 'Volvo XC60', mapContext: 'San Sebastián España' },
+      { id: 'alsacia', flag: '🎄', name: 'Alsacia Navideña (Colmar)', dates: '5–8 Dic 2026 (4 días)', base: 'Colmar / Estrasburgo', status: 'proposal', transport: 'Avión + Coche', mapContext: 'Alsacia Francia' },
+      { id: 'nuremberg', flag: '🥨', name: 'Núremberg & Baviera', dates: '5–8 Dic 2026 (4 días)', base: 'Núremberg Centro', status: 'proposal', transport: 'Avión + Metro', mapContext: 'Nuremberg Alemania' },
+      { id: 'budapest', flag: '✨', name: 'Budapest & Danubio', dates: '5–8 Dic 2026 (4 días)', base: 'Pest Centro', status: 'proposal', transport: 'Avión + Tranvía', mapContext: 'Budapest Hungría' },
+      { id: 'rumania', flag: '🐻', name: 'Transilvania (Rumanía)', dates: 'Puente de Mayo (4 días)', base: 'Sighișoara + Brașov', status: 'proposal', transport: 'Avión + SUV', mapContext: 'Transilvania Rumanía' },
+      { id: 'francia', flag: '🏰', name: 'Carcasona & Sur de Francia', dates: 'Puente / Invierno (4 días)', base: 'Carcasona', status: 'proposal', transport: 'Volvo XC60', mapContext: 'Carcasona Francia' },
+      { id: 'belgica', flag: '🇧🇪', name: 'Bélgica: Bruselas, Brujas & Gante', dates: 'Primavera (4 días)', base: 'Bruselas / Brujas', status: 'proposal', transport: 'Avión + Tren', mapContext: 'Bélgica' },
+      { id: 'dinamarca', flag: '🧱', name: 'Dinamarca: LEGOLAND & Copenhague', dates: 'Primavera / Verano (4 días)', base: 'Billund + Copenhague', status: 'proposal', transport: 'Avión + Coche', mapContext: 'Dinamarca' },
+      { id: 'birmingham', flag: '🍫', name: 'Birmingham, Cadbury & Warwick', dates: 'Escapada 4 días', base: 'Birmingham Centro', status: 'proposal', transport: 'Avión + Tren', mapContext: 'Birmingham UK' },
+      { id: 'grecia', flag: '🇬🇷', name: 'Grecia: Atenas, Riviera & Meteora', dates: 'Agosto (5 días)', base: 'Riviera de Atenas', status: 'proposal', transport: 'Avión + Coche', mapContext: 'Atenas Grecia' }
+    ];
+
+    const _extractedTripDaysCache = {};
+
+    function plannerEscapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
 
     function detectDefaultCantabriaDay() {
       const now = new Date();
@@ -28448,7 +28879,27 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
       };
     }
 
+    function loadMultiTripPlannerState() {
+      try {
+        const raw = localStorage.getItem(MULTI_TRIP_PLANNER_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            return {
+              selectedTripId: parsed.selectedTripId || 'cantabria',
+              trips: parsed.trips || {}
+            };
+          }
+        }
+      } catch (e) {}
+      return {
+        selectedTripId: 'cantabria',
+        trips: {}
+      };
+    }
+
     let cantabriaLiveState = loadCantabriaLiveState();
+    let multiTripPlannerState = loadMultiTripPlannerState();
 
     function saveCantabriaLiveState() {
       try {
@@ -28456,125 +28907,426 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
       } catch (e) {}
     }
 
-    function setCantabriaLiveDay(dayNum) {
-      cantabriaLiveState.activeDay = dayNum;
-      saveCantabriaLiveState();
-      renderCantabriaLivePlanners();
+    function saveMultiTripPlannerState() {
+      try {
+        localStorage.setItem(MULTI_TRIP_PLANNER_STORAGE_KEY, JSON.stringify(multiTripPlannerState));
+      } catch (e) {}
     }
 
-    function toggleCantabriaLiveStop(stopId) {
-      if (cantabriaLiveState.checked[stopId]) {
-        delete cantabriaLiveState.checked[stopId];
+    function getTripPlannerState(tripId) {
+      if (tripId === 'cantabria') return cantabriaLiveState;
+      if (!multiTripPlannerState.trips[tripId]) {
+        multiTripPlannerState.trips[tripId] = { checked: {}, activeDay: 1, onlyPending: false };
+      }
+      return multiTripPlannerState.trips[tripId];
+    }
+
+    function saveTripPlannerState(tripId) {
+      if (tripId === 'cantabria') {
+        saveCantabriaLiveState();
+      } else {
+        saveMultiTripPlannerState();
+      }
+    }
+
+    function cleanPlannerText(txt) {
+      return String(txt || '').replace(/\s+/g, ' ').trim();
+    }
+
+    function inferMapsQuery(title, detail, fallbackCtx) {
+      const cleanTitle = cleanPlannerText(title).replace(/^[^\wÁÉÍÓÚÑáéíóúñ]+/, '').split(/[:·(➔–-]/)[0].trim();
+      if (cleanTitle && cleanTitle.length >= 3) {
+        return `${cleanTitle}, ${fallbackCtx}`;
+      }
+      return fallbackCtx;
+    }
+
+    function extractDaysFromTripDom(tripId) {
+      const meta = PLANNER_TRIPS_CATALOG.find(t => t.id === tripId) || { id: tripId, mapContext: tripId, transport: '' };
+      const tabEl = document.getElementById('tab-' + tripId);
+      if (!tabEl) return [];
+      const isCarTrip = /XC60|Coche|SUV/i.test(meta.transport || '');
+      const days = [];
+
+      // Patrón 1: .day-card / .day-block / .day-item
+      const dayCards = Array.from(tabEl.querySelectorAll('.day-card'));
+      if (dayCards.length > 0) {
+        dayCards.forEach((card, dIdx) => {
+          const hEl = card.querySelector('.day-header h4, .day-header h3');
+          const pillEl = card.querySelector('.day-header .meta-pill, .day-header .badge');
+          const fullTitle = cleanPlannerText(hEl ? hEl.textContent : `Día ${dIdx + 1}`);
+          const km = cleanPlannerText(pillEl ? pillEl.textContent : meta.dates || '');
+          const stops = [];
+
+          // 1a) Con <li class="step-item">
+          const stepItems = Array.from(card.querySelectorAll('.step-item'));
+          if (stepItems.length > 0) {
+            stepItems.forEach((li, sIdx) => {
+              const tEl = li.querySelector('.step-time');
+              const dEl = li.querySelector('.step-desc');
+              const time = cleanPlannerText(tEl ? tEl.textContent : `Parada ${sIdx + 1}`);
+              const strongEl = dEl ? dEl.querySelector('strong') : null;
+              const rawDesc = cleanPlannerText(dEl ? dEl.textContent : li.textContent);
+              let title = strongEl ? cleanPlannerText(strongEl.textContent) : rawDesc.slice(0, 72);
+              title = title.replace(/[:.\s]+$/, '');
+              let detail = rawDesc;
+              if (strongEl && detail.startsWith(cleanPlannerText(strongEl.textContent))) {
+                detail = detail.slice(cleanPlannerText(strongEl.textContent).length).replace(/^[:.\-–\s]+/, '').trim();
+              }
+              if (!detail) detail = rawDesc;
+              const mapsQ = inferMapsQuery(title, detail, meta.mapContext);
+              const stopObj = {
+                id: `${tripId}_d${dIdx + 1}_s${sIdx + 1}`,
+                time,
+                title,
+                detail,
+                maps: mapsQ
+              };
+              if (isCarTrip && !/vuelo|aeropuerto|barajas/i.test(rawDesc)) {
+                stopObj.parking = `Buscar parking más cercano junto a ${title.split('(')[0].trim()}`;
+                stopObj.parkingMaps = `Parking cerca de ${mapsQ}`;
+              }
+              stops.push(stopObj);
+            });
+          } else {
+            // 1b) Tarjeta narrativa: dividir en hitos claros + Momento Estrella Marco
+            const bodyEl = card.querySelector('.day-body');
+            const paragraphs = bodyEl ? Array.from(bodyEl.querySelectorAll(':scope > p')) : [];
+            const fullParaText = cleanPlannerText(paragraphs.map(p => p.textContent).join(' '));
+            const sentences = fullParaText
+              .split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¡¿])/)
+              .map(s => s.trim())
+              .filter(s => s.length > 18);
+
+            // Agrupar en 3-5 hitos cómodos de chequear
+            const chunkSize = sentences.length > 8 ? 2 : 1;
+            const slotLabels = ['Mañana', 'Mediodía', 'Tarde', 'Atardecer', 'Noche'];
+            for (let i = 0; i < sentences.length; i += chunkSize) {
+              const block = sentences.slice(i, i + chunkSize).join(' ');
+              const idx = Math.floor(i / chunkSize);
+              const timeMatch = block.match(/\b(\d{1,2}:\d{2}\s*h?)\b/i);
+              const time = timeMatch ? timeMatch[1] : (slotLabels[idx] || `Paso ${idx + 1}`);
+              const shortTitle = block.length > 78 ? (block.slice(0, 74).replace(/\s+\S*$/, '') + '…') : block;
+              const mapsQ = inferMapsQuery(shortTitle, block, meta.mapContext);
+              const stopObj = {
+                id: `${tripId}_d${dIdx + 1}_s${idx + 1}`,
+                time,
+                title: shortTitle,
+                detail: block,
+                maps: mapsQ
+              };
+              if (isCarTrip) {
+                stopObj.parking = `Buscar aparcamiento más cercano para este tramo`;
+                stopObj.parkingMaps = `Parking cerca de ${mapsQ}`;
+              }
+              stops.push(stopObj);
+            }
+
+            const kidBox = card.querySelector('.kid-box');
+            if (kidBox) {
+              const kidDesc = cleanPlannerText(kidBox.querySelector('.desc') ? kidBox.querySelector('.desc').textContent : kidBox.textContent);
+              if (kidDesc) {
+                stops.push({
+                  id: `${tripId}_d${dIdx + 1}_kid`,
+                  time: '⭐ Marco (4a)',
+                  title: '⭐ Momento Estrella para Marco',
+                  detail: kidDesc,
+                  maps: inferMapsQuery(fullTitle, kidDesc, meta.mapContext)
+                });
+              }
+            }
+          }
+
+          if (stops.length > 0) {
+            days.push({
+              day: dIdx + 1,
+              shortLabel: `Día ${dIdx + 1}`,
+              fullTitle,
+              km: km || `${stops.length} paradas`,
+              stops
+            });
+          }
+        });
+        return days;
+      }
+
+      // Patrón 2: div.timeline-day con .timeline-item (Núremberg, Budapest)
+      const tlDays = Array.from(tabEl.querySelectorAll('div.timeline-day'));
+      if (tlDays.length > 0) {
+        tlDays.forEach((dayEl, dIdx) => {
+          const hEl = dayEl.querySelector('.day-header h3, .day-header h4');
+          const badgeEl = dayEl.querySelector('.day-header .badge');
+          const fullTitle = cleanPlannerText(hEl ? hEl.textContent : `Día ${dIdx + 1}`);
+          const km = cleanPlannerText(badgeEl ? badgeEl.textContent : `Día ${dIdx + 1}`);
+          const stops = [];
+          Array.from(dayEl.querySelectorAll('.timeline-item')).forEach((item, sIdx) => {
+            const tEl = item.querySelector('.time');
+            const cEl = item.querySelector('.content');
+            const strongEl = cEl ? cEl.querySelector('strong') : null;
+            const time = cleanPlannerText(tEl ? tEl.textContent : `Paso ${sIdx + 1}`);
+            const rawText = cleanPlannerText(cEl ? cEl.textContent : item.textContent);
+            const title = strongEl ? cleanPlannerText(strongEl.textContent).replace(/[:.\s]+$/, '') : rawText.slice(0, 72);
+            let detail = rawText;
+            if (strongEl && detail.startsWith(cleanPlannerText(strongEl.textContent))) {
+              detail = detail.slice(cleanPlannerText(strongEl.textContent).length).replace(/^[:.\-–\s]+/, '').trim();
+            }
+            if (!detail) detail = rawText;
+            stops.push({
+              id: `${tripId}_d${dIdx + 1}_s${sIdx + 1}`,
+              time,
+              title,
+              detail,
+              maps: inferMapsQuery(title, detail, meta.mapContext)
+            });
+          });
+          if (stops.length > 0) {
+            days.push({ day: dIdx + 1, shortLabel: `Día ${dIdx + 1}`, fullTitle, km, stops });
+          }
+        });
+        return days;
+      }
+
+      // Patrón 3: .timeline-item con .timeline-day y viñetas <br> (Granada)
+      const tlItems = Array.from(tabEl.querySelectorAll('.timeline-item'));
+      if (tlItems.length > 0) {
+        tlItems.forEach((item, dIdx) => {
+          const daySpan = item.querySelector('.timeline-day');
+          const h3 = item.querySelector('h3');
+          const fullTitle = cleanPlannerText(`${daySpan ? daySpan.textContent + ' · ' : ''}${h3 ? h3.textContent : ''}`) || `Día ${dIdx + 1}`;
+          const p = item.querySelector('p');
+          const stops = [];
+          if (p) {
+            const lines = p.innerHTML.split(/<br\s*\/?>/i).map(seg => seg.trim()).filter(Boolean);
+            lines.forEach((lineHtml, sIdx) => {
+              const tmp = document.createElement('div');
+              tmp.innerHTML = lineHtml;
+              const txt = cleanPlannerText(tmp.textContent).replace(/^[•\-–\s]+/, '');
+              if (!txt || txt.length < 6) return;
+              const m = txt.match(/^(\d{1,2}:\d{2}\s*h?(?:\s*[–-]\s*\d{1,2}:\d{2}\s*h?)?)\s*[:–-]?\s*(.*)$/i);
+              const time = m ? m[1] : `Paso ${sIdx + 1}`;
+              const rest = m ? m[2] : txt;
+              const splitIdx = rest.search(/[.(]/);
+              const title = splitIdx > 12 && splitIdx < 78 ? rest.slice(0, splitIdx).trim() : (rest.length > 74 ? rest.slice(0, 70).replace(/\s+\S*$/, '') + '…' : rest);
+              const mapsQ = inferMapsQuery(title, rest, meta.mapContext);
+              const stopObj = {
+                id: `${tripId}_d${dIdx + 1}_s${sIdx + 1}`,
+                time,
+                title,
+                detail: rest,
+                maps: mapsQ
+              };
+              if (isCarTrip) {
+                stopObj.parking = `Buscar aparcamiento más cercano junto a ${title.split('(')[0].trim()}`;
+                stopObj.parkingMaps = `Parking cerca de ${mapsQ}`;
+              }
+              stops.push(stopObj);
+            });
+          }
+          if (stops.length > 0) {
+            days.push({ day: dIdx + 1, shortLabel: `Día ${dIdx + 1}`, fullTitle, km: `${stops.length} paradas`, stops });
+          }
+        });
+      }
+
+      return days;
+    }
+
+    function getTripPlannerDays(tripId) {
+      if (tripId === 'cantabria') return CANTABRIA_LIVE_DAYS;
+      if (!_extractedTripDaysCache[tripId]) {
+        _extractedTripDaysCache[tripId] = extractDaysFromTripDom(tripId);
+      }
+      return _extractedTripDaysCache[tripId];
+    }
+
+    function getTripProgressStats(tripId) {
+      const days = getTripPlannerDays(tripId);
+      const state = getTripPlannerState(tripId);
+      const allStops = days.flatMap(d => d.stops);
+      const total = allStops.length;
+      const done = allStops.filter(s => !!state.checked[s.id]).length;
+      const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+      const activeDayObj = days.find(d => d.day === state.activeDay) || days[0] || null;
+      const nextStop = activeDayObj ? (activeDayObj.stops.find(s => !state.checked[s.id]) || null) : null;
+      return { days, state, total, done, pct, activeDayObj, nextStop };
+    }
+
+    function selectPlannerTrip(tripId, shouldScrollToStage) {
+      multiTripPlannerState.selectedTripId = tripId;
+      saveMultiTripPlannerState();
+      renderAllLivePlanners();
+      if (shouldScrollToStage) {
+        setTimeout(() => {
+          const stage = document.getElementById('planner-active-stage');
+          if (stage) stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 40);
+      }
+    }
+
+    function openTripPlanner(tripId) {
+      if (tripId) {
+        multiTripPlannerState.selectedTripId = tripId;
+        saveMultiTripPlannerState();
+      }
+      switchTab('planificador');
+      renderAllLivePlanners();
+      setTimeout(() => {
+        const stage = document.getElementById('planner-active-stage');
+        if (stage) stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+    }
+
+    function setPlannerTripDay(tripId, dayNum) {
+      const state = getTripPlannerState(tripId);
+      state.activeDay = dayNum;
+      saveTripPlannerState(tripId);
+      renderAllLivePlanners();
+    }
+
+    function togglePlannerTripStop(tripId, stopId) {
+      const state = getTripPlannerState(tripId);
+      if (state.checked[stopId]) {
+        delete state.checked[stopId];
       } else {
         const now = new Date();
         const hh = String(now.getHours()).padStart(2, '0');
         const mm = String(now.getMinutes()).padStart(2, '0');
-        cantabriaLiveState.checked[stopId] = `${hh}:${mm}`;
+        state.checked[stopId] = `${hh}:${mm}`;
       }
-      saveCantabriaLiveState();
-      renderCantabriaLivePlanners();
+      saveTripPlannerState(tripId);
+      renderAllLivePlanners();
     }
 
-    function toggleCantabriaLiveOnlyPending() {
-      cantabriaLiveState.onlyPending = !cantabriaLiveState.onlyPending;
-      saveCantabriaLiveState();
-      renderCantabriaLivePlanners();
+    function togglePlannerTripOnlyPending(tripId) {
+      const state = getTripPlannerState(tripId);
+      state.onlyPending = !state.onlyPending;
+      saveTripPlannerState(tripId);
+      renderAllLivePlanners();
     }
 
-    function resetCantabriaLiveDay(dayNum) {
-      const dayObj = CANTABRIA_LIVE_DAYS.find(d => d.day === dayNum);
+    function resetPlannerTripDay(tripId, dayNum) {
+      const days = getTripPlannerDays(tripId);
+      const dayObj = days.find(d => d.day === dayNum);
       if (!dayObj) return;
-      if (!confirm(`¿Desmarcar todas las paradas del ${dayObj.shortLabel}?`)) return;
-      dayObj.stops.forEach(s => { delete cantabriaLiveState.checked[s.id]; });
-      saveCantabriaLiveState();
-      renderCantabriaLivePlanners();
+      if (!confirm(`¿Desmarcar todas las paradas de ${dayObj.shortLabel}?`)) return;
+      const state = getTripPlannerState(tripId);
+      dayObj.stops.forEach(s => { delete state.checked[s.id]; });
+      saveTripPlannerState(tripId);
+      renderAllLivePlanners();
     }
+
+    // Aliases heredados por compatibilidad con Cantabria
+    function setCantabriaLiveDay(dayNum) { setPlannerTripDay('cantabria', dayNum); }
+    function toggleCantabriaLiveStop(stopId) { togglePlannerTripStop('cantabria', stopId); }
+    function toggleCantabriaLiveOnlyPending() { togglePlannerTripOnlyPending('cantabria'); }
+    function resetCantabriaLiveDay(dayNum) { resetPlannerTripDay('cantabria', dayNum); }
 
     function scrollToCantabriaSection(selector) {
       const el = document.querySelector(selector);
       if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
-    function buildCantabriaLivePlannerHTML(mode) {
-      const allStops = CANTABRIA_LIVE_DAYS.flatMap(d => d.stops);
-      const totalAll = allStops.length;
-      const doneAll = allStops.filter(s => !!cantabriaLiveState.checked[s.id]).length;
-      const pctAll = Math.round((doneAll / totalAll) * 100);
+    function buildTripChecklistHTML(tripId) {
+      const meta = PLANNER_TRIPS_CATALOG.find(t => t.id === tripId) || { id: tripId, flag: '🧭', name: tripId, dates: '', base: '', status: 'proposal', transport: '' };
+      const { days, state, total: totalAll, done: doneAll, pct: pctAll, activeDayObj: currentDayObj } = getTripProgressStats(tripId);
 
-      const currentDayObj = CANTABRIA_LIVE_DAYS.find(d => d.day === cantabriaLiveState.activeDay) || CANTABRIA_LIVE_DAYS[0];
-      const dayDoneCount = currentDayObj.stops.filter(s => !!cantabriaLiveState.checked[s.id]).length;
+      if (!days.length || !currentDayObj) {
+        return `<div class="live-route-card"><p style="margin:0; color:#475569;">No se encontraron paradas para este viaje.</p></div>`;
+      }
+
+      const dayDoneCount = currentDayObj.stops.filter(s => !!state.checked[s.id]).length;
       const dayTotalCount = currentDayObj.stops.length;
-
-      const nextIdx = currentDayObj.stops.findIndex(s => !cantabriaLiveState.checked[s.id]);
+      const nextIdx = currentDayObj.stops.findIndex(s => !state.checked[s.id]);
       const nextStop = nextIdx >= 0 ? currentDayObj.stops[nextIdx] : null;
       const afterNextStop = (nextIdx >= 0 && nextIdx + 1 < currentDayObj.stops.length) ? currentDayObj.stops[nextIdx + 1] : null;
 
       let nextBoxHTML = '';
       if (nextStop) {
         const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(nextStop.maps)}`;
+        const parkingMapsUrl = nextStop.parkingMaps
+          ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(nextStop.parkingMaps)}`
+          : '';
         const phoneBtn = nextStop.phone
-          ? `<a class="btn-live-maps" href="tel:${nextStop.phone}" onclick="event.stopPropagation()">📞 ${nextStop.phoneLabel || 'Llamar'}</a>`
+          ? `<a class="btn-live-maps" href="tel:${nextStop.phone}" onclick="event.stopPropagation()">📞 ${plannerEscapeHtml(nextStop.phoneLabel || 'Llamar')}</a>`
+          : '';
+        const parkingBtn = parkingMapsUrl
+          ? `<a class="btn-live-parking" href="${parkingMapsUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">🅿️ GPS Parking</a>`
+          : '';
+        const timingGridHTML = (nextStop.depart || nextStop.travel || nextStop.arrive || nextStop.duration)
+          ? `<div class="live-next-timing-grid">
+               <div class="live-next-timing-chip"><span class="live-timing-label">🚦 Salida</span><span class="live-timing-val">${plannerEscapeHtml(nextStop.depart || '—')}</span></div>
+               <div class="live-next-timing-chip"><span class="live-timing-label">🚗 En llegar</span><span class="live-timing-val">${plannerEscapeHtml(nextStop.travel || '—')}</span></div>
+               <div class="live-next-timing-chip"><span class="live-timing-label">📍 Llegada</span><span class="live-timing-val">${plannerEscapeHtml(nextStop.arrive || '—')}</span></div>
+               <div class="live-next-timing-chip"><span class="live-timing-label">⏱️ Duración</span><span class="live-timing-val">${plannerEscapeHtml(nextStop.duration || '—')}</span></div>
+             </div>`
+          : '';
+        const parkingBoxHTML = nextStop.parking
+          ? `<div class="live-next-parking-bar">
+               <div><strong>🅿️ Aparcar más cerca:</strong> ${plannerEscapeHtml(nextStop.parking)}</div>
+             </div>`
           : '';
         const afterLine = afterNextStop
-          ? `<div style="margin-top:6px; font-size:0.76rem; color:#A7F3D0; font-weight:700;">⏭️ Después · Salir ${afterNextStop.depart} (${afterNextStop.travel}) ➔ ${afterNextStop.title}</div>`
-          : `<div style="margin-top:6px; font-size:0.76rem; color:#A7F3D0; font-weight:700;">🏁 Última parada del ${currentDayObj.shortLabel}</div>`;
+          ? `<div style="margin-top:6px; font-size:0.76rem; color:#A7F3D0; font-weight:700;">⏭️ Después · ${afterNextStop.depart ? `Salir ${plannerEscapeHtml(afterNextStop.depart)} (${plannerEscapeHtml(afterNextStop.travel)})` : plannerEscapeHtml(afterNextStop.time)} ➔ ${plannerEscapeHtml(afterNextStop.title)}</div>`
+          : `<div style="margin-top:6px; font-size:0.76rem; color:#A7F3D0; font-weight:700;">🏁 Última parada de ${plannerEscapeHtml(currentDayObj.shortLabel)}</div>`;
+
         nextBoxHTML = `
           <div class="live-next-box">
             <div style="flex:1; min-width:240px;">
-              <div class="live-next-eyebrow">▶️ SIGUIENTE PARADA · ${currentDayObj.shortLabel.toUpperCase()} · ${nextStop.time}</div>
-              <div class="live-next-title">${nextStop.title}</div>
-              <div class="live-next-timing-grid">
-                <div class="live-next-timing-chip"><span class="live-timing-label">🚦 Salida</span><span class="live-timing-val">${nextStop.depart}</span></div>
-                <div class="live-next-timing-chip"><span class="live-timing-label">🚗 En llegar</span><span class="live-timing-val">${nextStop.travel}</span></div>
-                <div class="live-next-timing-chip"><span class="live-timing-label">📍 Llegada</span><span class="live-timing-val">${nextStop.arrive}</span></div>
-                <div class="live-next-timing-chip"><span class="live-timing-label">⏱️ Duración</span><span class="live-timing-val">${nextStop.duration}</span></div>
-              </div>
-              <p class="live-next-note">${nextStop.detail}</p>
+              <div class="live-next-eyebrow">▶️ SIGUIENTE PARADA · ${plannerEscapeHtml(currentDayObj.shortLabel.toUpperCase())} · ${plannerEscapeHtml(nextStop.time)}</div>
+              <div class="live-next-title">${plannerEscapeHtml(nextStop.title)}</div>
+              ${timingGridHTML}
+              ${parkingBoxHTML}
+              <p class="live-next-note" style="margin-top:6px;">${plannerEscapeHtml(nextStop.detail)}</p>
               ${afterLine}
             </div>
             <div class="live-next-actions">
-              <button type="button" class="btn-live-primary" onclick="toggleCantabriaLiveStop('${nextStop.id}')">✅ Marcar como hecha</button>
+              <button type="button" class="btn-live-primary" onclick="togglePlannerTripStop('${tripId}', '${nextStop.id}')">✅ Marcar como hecha</button>
+              ${parkingBtn}
               <a class="btn-live-maps" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">📍 Google Maps</a>
               ${phoneBtn}
             </div>
           </div>`;
       } else {
-        const nextDayBtn = currentDayObj.day < 4
-          ? `<button type="button" class="btn-live-primary" onclick="setCantabriaLiveDay(${currentDayObj.day + 1})">Ir al Día ${currentDayObj.day + 1} ➔</button>`
+        const hasNextDay = currentDayObj.day < days.length;
+        const nextDayBtn = hasNextDay
+          ? `<button type="button" class="btn-live-primary" onclick="setPlannerTripDay('${tripId}', ${currentDayObj.day + 1})">Ir al Día ${currentDayObj.day + 1} ➔</button>`
           : '';
         nextBoxHTML = `
           <div class="live-next-box all-done">
             <div style="flex:1; min-width:220px;">
-              <div class="live-next-eyebrow">🎉 ¡${currentDayObj.shortLabel.toUpperCase()} COMPLETADO AL 100%!</div>
-              <div class="live-next-title">${currentDayObj.day < 4 ? 'Todas las paradas de hoy están marcadas como hechas' : '🏆 ¡Viaje a Cantabria completado al 100%!'}</div>
-              <p class="live-next-note">${currentDayObj.day < 4 ? 'Pulsa para revisar ya el plan y la hora de salida de mañana.' : '¡Esperamos que hayáis disfrutado muchísimo con Marco!'}</p>
+              <div class="live-next-eyebrow">🎉 ¡${plannerEscapeHtml(currentDayObj.shortLabel.toUpperCase())} COMPLETADO AL 100%!</div>
+              <div class="live-next-title">${hasNextDay ? 'Todas las paradas de este día están marcadas como hechas' : `🏆 ¡Viaje a ${plannerEscapeHtml(meta.name)} completado al 100%!`}</div>
+              <p class="live-next-note">${hasNextDay ? 'Pulsa para pasar al siguiente día del itinerario.' : '¡Todos los checks de este viaje están completos!'}</p>
             </div>
             <div class="live-next-actions">${nextDayBtn}</div>
           </div>`;
       }
 
-      const dayTabsHTML = CANTABRIA_LIVE_DAYS.map(d => {
-        const dDone = d.stops.filter(s => !!cantabriaLiveState.checked[s.id]).length;
+      const dayTabsHTML = days.map(d => {
+        const dDone = d.stops.filter(s => !!state.checked[s.id]).length;
         const dTot = d.stops.length;
-        const isComplete = dDone === dTot;
+        const isComplete = dTot > 0 && dDone === dTot;
         const isActive = d.day === currentDayObj.day;
         return `
-          <button type="button" class="live-day-tab ${isActive ? 'active' : ''} ${isComplete ? 'day-complete' : ''}" onclick="setCantabriaLiveDay(${d.day})">
-            <span class="live-day-tab-title">${isComplete ? '✅ ' : ''}Día ${d.day} · ${d.shortLabel}</span>
-            <span class="live-day-tab-sub">${dDone}/${dTot} paradas</span>
+          <button type="button" class="live-day-tab ${isActive ? 'active' : ''} ${isComplete ? 'day-complete' : ''}" onclick="setPlannerTripDay('${tripId}', ${d.day})">
+            <span class="live-day-tab-title">${isComplete ? '✅ ' : ''}Día ${d.day}${d.shortLabel !== 'Día ' + d.day ? ' · ' + plannerEscapeHtml(d.shortLabel) : ''}</span>
+            <span class="live-day-tab-sub">${dDone}/${dTot} checks</span>
           </button>`;
       }).join('');
 
-      const visibleStops = cantabriaLiveState.onlyPending
-        ? currentDayObj.stops.filter(s => !cantabriaLiveState.checked[s.id])
+      const visibleStops = state.onlyPending
+        ? currentDayObj.stops.filter(s => !state.checked[s.id])
         : currentDayObj.stops;
 
       const stopsHTML = visibleStops.length
         ? visibleStops.map(s => {
-            const doneTime = cantabriaLiveState.checked[s.id];
+            const doneTime = state.checked[s.id];
             const isDone = !!doneTime;
             const isNext = nextStop && nextStop.id === s.id;
             const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.maps)}`;
+            const parkingMapsUrl = s.parkingMaps
+              ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.parkingMaps)}`
+              : '';
             const statusPill = isDone
               ? `<span class="live-stop-status-pill pill-done">✅ HECHO · ${doneTime}</span>`
               : (isNext
@@ -28583,24 +29335,35 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             const phoneLink = s.phone
               ? `<a class="live-mini-link tel-link" href="tel:${s.phone}" onclick="event.stopPropagation()">📞 ${s.phone}</a>`
               : '';
+            const timingHTML = (s.depart || s.travel || s.arrive || s.duration)
+              ? `<div class="live-timing-grid">
+                   <div class="live-timing-chip"><span class="live-timing-label">🚦 Salida</span><span class="live-timing-val">${plannerEscapeHtml(s.depart || '—')}</span></div>
+                   <div class="live-timing-chip"><span class="live-timing-label">🚗 En llegar</span><span class="live-timing-val">${plannerEscapeHtml(s.travel || '—')}</span></div>
+                   <div class="live-timing-chip"><span class="live-timing-label">📍 Llegada</span><span class="live-timing-val">${plannerEscapeHtml(s.arrive || '—')}</span></div>
+                   <div class="live-timing-chip"><span class="live-timing-label">⏱️ Duración</span><span class="live-timing-val">${plannerEscapeHtml(s.duration || '—')}</span></div>
+                 </div>`
+              : '';
+            const parkingBarHTML = s.parking
+              ? `<div class="live-parking-bar">
+                   <div class="live-parking-text"><strong>🅿️ Aparcar más cerca:</strong> ${plannerEscapeHtml(s.parking)}</div>
+                   ${parkingMapsUrl ? `<a class="live-mini-link parking-link" href="${parkingMapsUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">🅿️ GPS Parking</a>` : ''}
+                 </div>`
+              : '';
+
             return `
-              <div class="live-stop-row ${isDone ? 'is-done' : ''} ${isNext ? 'is-next' : ''}" onclick="toggleCantabriaLiveStop('${s.id}')">
-                <input type="checkbox" class="live-stop-check" ${isDone ? 'checked' : ''} onclick="event.stopPropagation(); toggleCantabriaLiveStop('${s.id}')" aria-label="Marcar ${s.title}"/>
+              <div class="live-stop-row ${isDone ? 'is-done' : ''} ${isNext ? 'is-next' : ''}" onclick="togglePlannerTripStop('${tripId}', '${s.id}')">
+                <input type="checkbox" class="live-stop-check" ${isDone ? 'checked' : ''} onclick="event.stopPropagation(); togglePlannerTripStop('${tripId}', '${s.id}')" aria-label="Marcar ${plannerEscapeHtml(s.title)}"/>
                 <div class="live-stop-body">
                   <div class="live-stop-meta">
-                    <span class="live-stop-time">🕒 ${s.time}</span>
+                    <span class="live-stop-time">🕒 ${plannerEscapeHtml(s.time)}</span>
                     ${statusPill}
                   </div>
-                  <div class="live-stop-title">${s.title}</div>
-                  <div class="live-timing-grid">
-                    <div class="live-timing-chip"><span class="live-timing-label">🚦 Salida</span><span class="live-timing-val">${s.depart}</span></div>
-                    <div class="live-timing-chip"><span class="live-timing-label">🚗 En llegar</span><span class="live-timing-val">${s.travel}</span></div>
-                    <div class="live-timing-chip"><span class="live-timing-label">📍 Llegada</span><span class="live-timing-val">${s.arrive}</span></div>
-                    <div class="live-timing-chip"><span class="live-timing-label">⏱️ Duración</span><span class="live-timing-val">${s.duration}</span></div>
-                  </div>
-                  <div class="live-stop-detail">${s.detail}</div>
+                  <div class="live-stop-title">${plannerEscapeHtml(s.title)}</div>
+                  ${timingHTML}
+                  ${parkingBarHTML}
+                  <div class="live-stop-detail">${plannerEscapeHtml(s.detail)}</div>
                   <div class="live-stop-actions">
-                    <a class="live-mini-link maps-link" href="${mapsUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">📍 Abrir en Google Maps</a>
+                    <a class="live-mini-link maps-link" href="${mapsUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">📍 Abrir destino en Maps</a>
                     ${phoneLink}
                   </div>
                 </div>
@@ -28608,24 +29371,20 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
           }).join('')
         : `<div style="text-align:center; padding:18px; color:#047857; font-weight:700; background:#F0FDF4; border-radius:10px; border:1px dashed #86EFAC;">✅ No quedan paradas pendientes en el Día ${currentDayObj.day}.</div>`;
 
-      const rightCta = mode === 'overview'
-        ? `<button type="button" class="live-footer-btn-cta" onclick="switchTab('cantabria')">🌲 Ficha completa de Cantabria (Casa de Postas, comidas y presupuesto) ➔</button>`
-        : `<div style="display:flex; flex-wrap:wrap; gap:6px;">
-             <button type="button" class="live-footer-btn" onclick="scrollToCantabriaSection('#pinned-card-casa-postas')">🏡 Casa de Postas</button>
-             <button type="button" class="live-footer-btn" onclick="scrollToCantabriaSection('#meals-section-cantabria')">🍽️ Comidas</button>
-             <button type="button" class="live-footer-btn" onclick="scrollToCantabriaSection('#ct-paid-expenses-panel')">💶 Gastos</button>
-           </div>`;
+      const statusBadge = meta.status === 'accepted'
+        ? `<span class="live-route-badge">✅ VIAJE ACEPTADO · EN RUTA</span>`
+        : `<span class="live-route-badge" style="background:#334155;">📋 CHECKLIST DEL VIAJE</span>`;
 
       return `
-        <div class="live-route-card">
+        <div class="live-route-card" id="planner-active-stage">
           <div class="live-route-header">
             <div style="flex:1; min-width:240px;">
               <div class="live-route-badge-row">
-                <span class="live-route-badge">✅ VIAJE ACEPTADO · EN RUTA</span>
-                <span class="live-route-badge-sub">🏡 Casa de Postas (Meruelo) · 5–8 Dic 2026</span>
+                ${statusBadge}
+                <span class="live-route-badge-sub">🏡 ${plannerEscapeHtml(meta.base)} · ${plannerEscapeHtml(meta.dates)}</span>
               </div>
-              <h2 class="live-route-title">🧭 Planificador en Ruta: Cantabria día a día</h2>
-              <p class="live-route-sub">Ve marcando cada parada según la vais viendo (se guarda automáticamente en tu móvil) para saber al instante qué toca luego y a qué hora.</p>
+              <h2 class="live-route-title">${meta.flag} ${plannerEscapeHtml(meta.name)}</h2>
+              <p class="live-route-sub">Marca cada parada conforme la haces (guardado automático en tu dispositivo). Cada parada con coche incluye el <strong>aparcamiento más cercano con GPS</strong>.</p>
             </div>
             <div class="live-route-progress-wrap">
               <div class="live-route-progress-top">
@@ -28638,32 +29397,205 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             </div>
           </div>
           ${nextBoxHTML}
-          <div class="live-day-tabs">${dayTabsHTML}</div>
+          <div class="live-day-tabs" style="grid-template-columns: repeat(${Math.min(days.length, 5)}, minmax(0, 1fr));">${dayTabsHTML}</div>
           <div class="live-day-summary-bar">
-            <strong>${currentDayObj.fullTitle}</strong>
-            <span>🚗 ${currentDayObj.km} · <strong>${dayDoneCount}/${dayTotalCount}</strong> hechas</span>
+            <strong>${plannerEscapeHtml(currentDayObj.fullTitle)}</strong>
+            <span>🧭 ${plannerEscapeHtml(currentDayObj.km)} · <strong>${dayDoneCount}/${dayTotalCount}</strong> hechas</span>
           </div>
           <div class="live-stops-list">${stopsHTML}</div>
           <div class="live-route-footer">
             <div style="display:flex; flex-wrap:wrap; gap:6px;">
-              <button type="button" class="live-footer-btn ${cantabriaLiveState.onlyPending ? 'active' : ''}" onclick="toggleCantabriaLiveOnlyPending()">
-                ${cantabriaLiveState.onlyPending ? '👁️ Ver todas las paradas' : '🔎 Ver solo pendientes'}
+              <button type="button" class="live-footer-btn ${state.onlyPending ? 'active' : ''}" onclick="togglePlannerTripOnlyPending('${tripId}')">
+                ${state.onlyPending ? '👁️ Ver todas las paradas' : '🔎 Ver solo pendientes'}
               </button>
-              <button type="button" class="live-footer-btn" onclick="resetCantabriaLiveDay(${currentDayObj.day})">🔄 Reiniciar ${currentDayObj.shortLabel}</button>
+              <button type="button" class="live-footer-btn" onclick="resetPlannerTripDay('${tripId}', ${currentDayObj.day})">🔄 Reiniciar ${plannerEscapeHtml(currentDayObj.shortLabel)}</button>
             </div>
-            ${rightCta}
+            <button type="button" class="live-footer-btn-cta" onclick="switchTab('${tripId}')">📖 Abrir guía completa de ${plannerEscapeHtml(meta.name)} ➔</button>
           </div>
         </div>`;
     }
 
-    function renderCantabriaLivePlanners() {
-      const ov = document.getElementById('live-route-planner-overview');
-      if (ov) ov.innerHTML = buildCantabriaLivePlannerHTML('overview');
-      const ct = document.getElementById('live-route-planner-cantabria');
-      if (ct) ct.innerHTML = buildCantabriaLivePlannerHTML('cantabria');
+    function renderMultiTripPlannerHub() {
+      const root = document.getElementById('multi-trip-planner-root');
+      if (!root) return;
+      const selectedId = multiTripPlannerState.selectedTripId || 'cantabria';
+      const activeTrip = PLANNER_TRIPS_CATALOG.find(t => t.status === 'accepted') || PLANNER_TRIPS_CATALOG[0];
+      const otherTrips = PLANNER_TRIPS_CATALOG.filter(t => t.id !== activeTrip.id);
+
+      const renderTripCard = (t) => {
+        const stats = getTripProgressStats(t.id);
+        const isSelected = t.id === selectedId;
+        const isDoneTrip = typeof isTripRealizado === 'function' && isTripRealizado(t.id);
+        const tagHtml = t.status === 'accepted'
+          ? `<span class="planner-trip-status-tag tag-accepted">✅ EN RUTA</span>`
+          : (isDoneTrip
+              ? `<span class="planner-trip-status-tag tag-realizado">🏆 REALIZADO</span>`
+              : `<span class="planner-trip-status-tag tag-proposal">${plannerEscapeHtml(t.transport)}</span>`);
+        return `
+          <button type="button" class="planner-trip-pill-card ${t.status === 'accepted' ? 'is-accepted' : ''} ${isSelected ? 'is-selected' : ''}" onclick="selectPlannerTrip('${t.id}', true)">
+            <div class="planner-trip-pill-top">
+              <span style="font-size:1.35rem; line-height:1;">${t.flag}</span>
+              ${tagHtml}
+            </div>
+            <div class="planner-trip-pill-name">${plannerEscapeHtml(t.name)}</div>
+            <div class="planner-trip-pill-dates">📅 ${plannerEscapeHtml(t.dates)}</div>
+            <div class="planner-trip-mini-progress">
+              <div class="planner-trip-mini-fill" style="width:${stats.pct}%;"></div>
+            </div>
+            <div class="planner-trip-pill-foot">
+              <span>${stats.done}/${stats.total} checks (${stats.pct}%)</span>
+              <span>${isSelected ? '📍 Viendo ahora' : 'Abrir checks ➔'}</span>
+            </div>
+          </button>`;
+      };
+
+      const selectedMeta = PLANNER_TRIPS_CATALOG.find(t => t.id === selectedId) || activeTrip;
+
+      root.innerHTML = `
+        <div class="planner-section-head">
+          <h3 class="planner-section-title">✅ Viaje Activo / En Ruta</h3>
+          <span class="planner-section-sub">Con horarios exactos y aparcamientos más cercanos con GPS</span>
+        </div>
+        <div class="planner-trips-selector-grid" style="grid-template-columns: minmax(0, 1fr); margin-bottom: 20px;">
+          ${renderTripCard(activeTrip)}
+        </div>
+
+        <div class="planner-section-head">
+          <h3 class="planner-section-title">🗺️ Resto de Viajes por Separado (${otherTrips.length} destinos)</h3>
+          <span class="planner-section-sub">Toca cualquier viaje para ver sus días y marcar checks</span>
+        </div>
+        <div class="planner-trips-selector-grid">
+          ${otherTrips.map(renderTripCard).join('')}
+        </div>
+
+        <div class="planner-stage-divider">
+          <span>📋 CHECKLIST SELECCIONADO · ${selectedMeta.flag} ${plannerEscapeHtml(selectedMeta.name)}</span>
+        </div>
+        ${buildTripChecklistHTML(selectedId)}
+      `;
     }
 
-    document.addEventListener('DOMContentLoaded', renderCantabriaLivePlanners);
+    function renderOverviewCompactPlanner() {
+      const ov = document.getElementById('live-route-planner-overview');
+      if (!ov) return;
+      const stats = getTripProgressStats('cantabria');
+      const next = stats.nextStop;
+      const parkingBtn = (next && next.parkingMaps)
+        ? `<a class="btn-live-parking" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(next.parkingMaps)}" target="_blank" rel="noopener noreferrer">🅿️ GPS Parking</a>`
+        : '';
+      const nextLine = next
+        ? `<div>
+             <div style="font-size:0.72rem; font-weight:800; color:#6EE7B7; text-transform:uppercase; letter-spacing:0.4px;">▶️ SIGUIENTE PARADA · ${plannerEscapeHtml(stats.activeDayObj.shortLabel)} · ${plannerEscapeHtml(next.time)}</div>
+             <div style="font-weight:900; font-size:0.98rem; color:#FFF; margin-top:2px;">${plannerEscapeHtml(next.title)}</div>
+             ${next.parking ? `<div style="font-size:0.77rem; color:#BFDBFE; margin-top:3px;"><strong>🅿️ Aparcar:</strong> ${plannerEscapeHtml(next.parking)}</div>` : ''}
+           </div>`
+        : `<div style="font-weight:800; color:#A7F3D0;">🎉 ¡Día actual completado! Abre el planificador para ver el siguiente día.</div>`;
+
+      ov.innerHTML = `
+        <div class="overview-planner-banner">
+          <div class="overview-planner-top">
+            <div style="flex:1; min-width:240px;">
+              <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin-bottom:5px;">
+                <span style="background:#10B981; color:#FFF; font-size:0.7rem; font-weight:800; padding:3px 10px; border-radius:999px; text-transform:uppercase;">✅ VIAJE EN RUTA · CANTABRIA</span>
+                <span style="background:rgba(255,255,255,0.14); color:#A7F3D0; font-size:0.72rem; font-weight:800; padding:3px 10px; border-radius:999px;">${stats.done}/${stats.total} checks (${stats.pct}%)</span>
+              </div>
+              <h2 style="margin:0; font-size:1.22rem; font-weight:900; color:#FFF;">🧭 Planificador en Ruta y Checks (Separado por Viaje)</h2>
+              <p style="margin:3px 0 0 0; font-size:0.84rem; color:#CBD5E1;">Abre el planificador dedicado para ver cada viaje por separado, marcar paradas hechas y abrir el GPS del parking más cercano.</p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+              <button type="button" class="btn-live-primary" onclick="openTripPlanner('cantabria')" style="padding:11px 16px; font-size:0.9rem;">🧭 Abrir Planificador y Checks ➔</button>
+              ${parkingBtn}
+            </div>
+          </div>
+          <div class="overview-planner-next">
+            ${nextLine}
+            <button type="button" class="btn-live-maps" onclick="openTripPlanner('cantabria')">Ver los 13 viajes en Planificador ➔</button>
+          </div>
+        </div>`;
+    }
+
+    function renderTripGuideBridges() {
+      PLANNER_TRIPS_CATALOG.forEach(meta => {
+        const stats = getTripProgressStats(meta.id);
+        const bridgeId = meta.id === 'cantabria' ? 'live-route-planner-cantabria' : `trip-planner-bridge-${meta.id}`;
+        let mountEl = document.getElementById(bridgeId);
+        if (!mountEl) {
+          const tabEl = document.getElementById('tab-' + meta.id);
+          if (!tabEl) return;
+          const container = tabEl.querySelector('.container');
+          if (!container) return;
+          mountEl = document.createElement('section');
+          mountEl.id = bridgeId;
+          const directUrlBar = container.querySelector('.trip-direct-url-bar');
+          if (directUrlBar && directUrlBar.nextSibling) {
+            container.insertBefore(mountEl, directUrlBar.nextSibling);
+          } else {
+            container.prepend(mountEl);
+          }
+        }
+        const nextInfo = stats.nextStop
+          ? `Siguiente: <strong>${plannerEscapeHtml(stats.nextStop.title)}</strong>${stats.nextStop.parking ? ' · 🅿️ con GPS parking' : ''}`
+          : '✅ Todas las paradas de este día marcadas';
+
+        mountEl.innerHTML = `
+          <div class="trip-planner-bridge-bar">
+            <div style="flex:1; min-width:220px;">
+              <div style="font-size:0.72rem; font-weight:800; color:#047857; text-transform:uppercase; letter-spacing:0.4px;">
+                📖 GUÍA COMPLETA DE ${plannerEscapeHtml(meta.name.toUpperCase())} · PLANIFICADOR SEPARADO
+              </div>
+              <div style="font-size:0.86rem; color:#0F172A; font-weight:700; margin-top:3px;">
+                Progreso en checks: <strong style="color:#059669;">${stats.done}/${stats.total} (${stats.pct}%)</strong> · <span style="font-weight:500; color:#475569;">${nextInfo}</span>
+              </div>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+              <button type="button" class="btn-live-primary" onclick="openTripPlanner('${meta.id}')">✅ Abrir Planificador y Checks (${stats.done}/${stats.total}) ➔</button>
+              ${meta.id === 'cantabria' ? `<button type="button" class="live-footer-btn" onclick="scrollToCantabriaSection('#pinned-card-casa-postas')">🏡 Casa</button><button type="button" class="live-footer-btn" onclick="scrollToCantabriaSection('#meals-section-cantabria')">🍽️ Comidas</button><button type="button" class="live-footer-btn" onclick="scrollToCantabriaSection('#ct-paid-expenses-panel')">💶 Gastos</button>` : ''}
+            </div>
+          </div>`;
+      });
+    }
+
+    function syncOverviewCardsChecksButtons() {
+      PLANNER_TRIPS_CATALOG.forEach(meta => {
+        const card = document.querySelector(`#tab-overview .trip-card-link[data-trip="${meta.id}"]`);
+        if (!card) return;
+        const footer = card.querySelector('.trip-card-footer');
+        if (!footer) return;
+        const stats = getTripProgressStats(meta.id);
+        let btn = footer.querySelector('.btn-card-open-checks');
+        if (!btn) {
+          const existingPortalBtn = footer.querySelector('.btn-portal');
+          const actionsWrap = document.createElement('div');
+          actionsWrap.className = 'trip-card-quick-actions';
+          btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'btn-card-open-checks';
+          btn.onclick = (e) => { e.stopPropagation(); openTripPlanner(meta.id); };
+          actionsWrap.appendChild(btn);
+          if (existingPortalBtn) {
+            footer.insertBefore(actionsWrap, existingPortalBtn);
+            actionsWrap.appendChild(existingPortalBtn);
+          } else {
+            footer.appendChild(actionsWrap);
+          }
+        }
+        btn.innerHTML = `✅ Checks (${stats.done}/${stats.total})`;
+      });
+    }
+
+    function renderAllLivePlanners() {
+      renderOverviewCompactPlanner();
+      renderMultiTripPlannerHub();
+      renderTripGuideBridges();
+      syncOverviewCardsChecksButtons();
+    }
+
+    // Compatibilidad con llamadas previas
+    function renderCantabriaLivePlanners() {
+      renderAllLivePlanners();
+    }
+
+    document.addEventListener('DOMContentLoaded', renderAllLivePlanners);
 </script>
 <!-- BOTÓN FLOTANTE ASISTENTE BRÚJULA AI (ACCESIBLE EN ESCRITORIO) -->
 <div id="brujula-ai-fab" onclick="switchTab('asistente')" title="Abrir Asistente Inteligente Brújula AI">
@@ -28677,13 +29609,13 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
 <span class="app-tab-icon">🏡</span>
 <span class="app-tab-label">Viajes</span>
 </button>
+<button aria-label="Abrir planificador y checks por viaje" class="app-tab-btn" id="tab-btn-planificador" onclick="switchTab('planificador')">
+<span class="app-tab-icon">🧭</span>
+<span class="app-tab-label">Planificador</span>
+</button>
 <button aria-label="Ver calendario anual" class="app-tab-btn" id="tab-btn-calendario" onclick="switchTab('calendario')">
 <span class="app-tab-icon">📅</span>
 <span class="app-tab-label">Calendario</span>
-</button>
-<button aria-label="Ajustar filtros y ocupantes" class="app-tab-btn" id="tab-btn-filtros" onclick="openConfigModal()">
-<span class="app-tab-icon">⚙️</span>
-<span class="app-tab-label">Filtros</span>
 </button>
 <button aria-label="Ver mis fotos privadas" class="app-tab-btn" id="tab-btn-fotos" onclick="switchTab('mis-fotos')">
 <span class="app-tab-icon">📸</span>

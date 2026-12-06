@@ -2355,3 +2355,9 @@ DETALLE DE LAS MEJORAS APLICADAS:
   * Reajustado paseo llano por Puertochico, Paseo de Pereda, Jardines de Pereda y Centro Botín a `15:45 – 17:05h` y Navidad a `17:05 – 19:00h`.
 - Validado con `node --check` y Playwright móvil (390px, 0 errores JS, 0px desbordamiento).
 
+### [2026-12-06 23:05] - CANTABRIA - DÍA 3 (LUN 7 DIC): ELIMINADO LAREDO (TÚNEL LA ATALAYA) Y SALIDA FIJADA A LAS 09:00H DESDE CASA DE POSTAS
+- **Ajuste Solicitado por Adrián en Ruta:**
+  * **Sin Laredo / Túnel de La Atalaya** (mirador marcado temporalmente cerrado y desvío de ~1h en dirección contraria): salida más relajada a las **09:00h** desde Casa de Postas (en lugar de 08:45h), **~105 km totales** (-15 km).
+  * **Horario definitivo Lunes 7 Dic:** `09:00–09:15h` Casa ➔ Santoña (`Parking C/ Virgen del Puerto, 5A`) ➔ `09:15–10:35h` desayuno sin prisas en **La Cañuta** + paseo y anchoas ➔ `10:35–11:15h` A-8 directa a Santander ➔ `11:20–13:30h` **Península de La Magdalena** (`2h 10m`, llegando a las `11:15h` al Parking Avda. de la Magdalena, 3 / Playa del Camello, sobrados para pingüinos `12:00h` y focas `12:15h`) ➔ salida `13:30h` hacia **Parking Indigo Alfonso XIII – Centro Botín** (Plan B: Interparking Castelar; Pombo cerrado por obras) ➔ `14:00–15:40h` **✅ Mesón Campos** (Cocido Lebaniego reservado) ➔ `15:45–17:05h` Bahía/Centro Botín ➔ `17:05–19:00h` Navidad y Noria ➔ `19:25–20:30h` Liérganes iluminado ➔ `20:50h` Casa de Postas.
+- Actualizados `CANTABRIA_LIVE_DAYS`, timeline, portada, presupuesto, tabla de actividades, `CANTABRIA_MAP_DATA`, `OUTLOOK_DAYS_CONFIG` y texto WhatsApp en `index.html`. Validado con `node --check` y Playwright móvil (390px, 0 errores JS, 0px desbordamiento).
+

@@ -5080,6 +5080,126 @@
       color: #334155;
       border: 1px solid #E2E8F0;
     }
+    .car-sync-panel {
+      background: linear-gradient(135deg, #EFF6FF 0%, #F8FAFC 100%);
+      border: 1.5px solid #BFDBFE;
+      border-radius: 12px;
+      padding: 11px 12px;
+      margin-bottom: 12px;
+    }
+    .car-sync-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .car-sync-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #1E3A8A;
+      line-height: 1.25;
+    }
+    .car-sync-hint {
+      font-size: 0.72rem;
+      color: #475569;
+      margin-top: 2px;
+      line-height: 1.35;
+    }
+    .car-sync-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 8px;
+    }
+    .btn-car-route {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: #1D4ED8;
+      color: #FFFFFF;
+      border: none;
+      border-radius: 9px;
+      padding: 8px 12px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 2px 6px rgba(29, 78, 216, 0.25);
+      flex: 1 1 210px;
+      text-align: center;
+    }
+    .btn-car-route:hover { background: #1E40AF; color: #FFFFFF; }
+    .btn-car-ics {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: #FFFFFF;
+      color: #1E3A8A;
+      border: 1.5px solid #93C5FD;
+      border-radius: 9px;
+      padding: 8px 11px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      cursor: pointer;
+      flex: 1 1 160px;
+    }
+    .btn-car-ics:hover { background: #DBEAFE; }
+    .car-sync-stops-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: #475569;
+      margin-bottom: 5px;
+    }
+    .car-sync-stops-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .car-sync-stop-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #FFFFFF;
+      color: #0F172A;
+      border: 1px solid #CBD5E1;
+      border-radius: 999px;
+      padding: 5px 10px;
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.14s ease;
+      max-width: 100%;
+    }
+    .car-sync-stop-pill:hover {
+      border-color: #2563EB;
+      background: #EFF6FF;
+      color: #1D4ED8;
+    }
+    .car-sync-stop-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #1D4ED8;
+      color: #FFFFFF;
+      font-size: 0.66rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .car-sync-stop-pill.is-done-pill {
+      background: #F0FDF4;
+      border-color: #86EFAC;
+      color: #166534;
+    }
+    .car-sync-stop-pill.is-done-pill .car-sync-stop-num {
+      background: #059669;
+    }
     .live-stops-list {
       display: flex;
       flex-direction: column;
@@ -29198,6 +29318,198 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
       if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
 
+    function getPlannerCarStopShortLabel(stop) {
+      const q = (stop.parkingMaps || stop.maps || '').trim();
+      if (!q) return (stop.title || 'Destino').slice(0, 26);
+      if (/Virgen del Puerto/i.test(q)) return 'Santoña (Parking gratis)';
+      if (/Avenida de la Magdalena/i.test(q)) return 'La Magdalena (Parking)';
+      if (/Indigo Alfonso XIII/i.test(q)) return 'Santander (Indigo Centro Botín)';
+      if (/Paseo de Velasco.*Li[eé]rganes/i.test(q)) return 'Liérganes (Puente Mayor)';
+      if (/Casa de Postas/i.test(q)) return 'Casa de Postas (Meruelo)';
+      if (/P[ií]o Baroja/i.test(q)) return 'Bilbao (Parking Pío Baroja)';
+      if (/Saba Amestoy/i.test(q)) return 'Castro-Urdiales (Saba Amestoy)';
+      if (/Plaza de la Villa.*Noja/i.test(q)) return 'Noja (Plaza de la Villa)';
+      if (/Acceso Obreg[oó]n/i.test(q)) return 'Cabárceno (Acceso Obregón)';
+      if (/Telef[eé]rico de Cab[aá]rceno/i.test(q)) return 'Cabárceno (Teleférico)';
+      if (/Restaurante Los Osos/i.test(q)) return 'Cabárceno (Los Osos)';
+      if (/^Quer,/i.test(q)) return 'Quer (Vuelta a casa)';
+      if (/El Soplao/i.test(q)) return 'Cueva El Soplao';
+      if (/Secuoyas/i.test(q)) return 'Bosque de Secuoyas';
+      if (/Altamira/i.test(q)) return 'Museo Altamira';
+      if (/Plaza del Rey.*Santillana/i.test(q)) return 'Santillana del Mar';
+      if (/El Ansar.*Cartes/i.test(q)) return 'Cartes (Navidad)';
+      const firstPart = q.split(',')[0].replace(/^(Parking\s+(gratuito|público|cerca de)|Aparcamiento\s+(gratuito|de la)?)\s*/i, '').trim();
+      return firstPart.length > 28 ? firstPart.slice(0, 27) + '…' : (firstPart || q.slice(0, 28));
+    }
+
+    function getPlannerDayCarStops(dayObj, checkedMap) {
+      const grouped = [];
+      (dayObj.stops || []).forEach(s => {
+        const query = (s.parkingMaps || s.maps || '').trim();
+        if (!query) return;
+        const norm = query.toLowerCase();
+        const isStopDone = !!(checkedMap && checkedMap[s.id]);
+        const prev = grouped.length ? grouped[grouped.length - 1] : null;
+        if (prev && prev.norm === norm) {
+          prev.isDone = prev.isDone && isStopDone;
+          return;
+        }
+        grouped.push({
+          norm,
+          query,
+          label: getPlannerCarStopShortLabel(s),
+          time: s.arrive || (s.time || '').split('–')[0].trim(),
+          isDone: isStopDone
+        });
+      });
+      return grouped;
+    }
+
+    function buildGoogleMapsMultiStopUrl(carStops, isDriving) {
+      if (!carStops || !carStops.length) return '';
+      const mode = isDriving ? 'driving' : 'walking';
+      const dest = carStops[carStops.length - 1].query;
+      const waypoints = carStops.slice(0, -1).slice(0, 9).map(s => s.query);
+      let url = `https://www.google.com/maps/dir/?api=1&travelmode=${mode}&destination=${encodeURIComponent(dest)}`;
+      if (waypoints.length) {
+        url += `&waypoints=${encodeURIComponent(waypoints.join('|'))}`;
+      }
+      return url;
+    }
+
+    function escapePlannerIcsText(str) {
+      return String(str || '')
+        .replace(/\\/g, '\\\\')
+        .replace(/\r?\n/g, '\\n')
+        .replace(/,/g, '\\,')
+        .replace(/;/g, '\\;');
+    }
+
+    function parsePlannerStopTimes(timeStr) {
+      const matches = String(timeStr || '').match(/(\d{1,2}):(\d{2})/g);
+      if (!matches || !matches.length) return { sh: 9, sm: 0, eh: 10, em: 0 };
+      const [sh, sm] = matches[0].split(':').map(Number);
+      if (matches.length >= 2) {
+        const [eh, em] = matches[1].split(':').map(Number);
+        return { sh, sm, eh, em };
+      }
+      const endMins = sh * 60 + sm + 45;
+      return { sh, sm, eh: Math.min(23, Math.floor(endMins / 60)), em: endMins % 60 };
+    }
+
+    function downloadPlannerDayICS(tripId, dayNum, btnEl) {
+      const days = getTripPlannerDays(tripId);
+      const dayObj = days.find(d => d.day === dayNum);
+      if (!dayObj || !dayObj.stops || !dayObj.stops.length) return;
+      const pad = n => String(n).padStart(2, '0');
+      let baseDate = dayObj.dateISO || '';
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(baseDate)) {
+        const d = new Date();
+        d.setDate(d.getDate() + Math.max(0, dayNum - 1));
+        baseDate = `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+      }
+      const dateCompact = baseDate.replace(/-/g, '');
+      const now = new Date();
+      const stamp = `${now.getUTCFullYear()}${pad(now.getUTCMonth() + 1)}${pad(now.getUTCDate())}T${pad(now.getUTCHours())}${pad(now.getUTCMinutes())}${pad(now.getUTCSeconds())}Z`;
+
+      const lines = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Viajes Familiares//Planificador Coche//ES',
+        'CALSCALE:GREGORIAN',
+        'METHOD:PUBLISH',
+        'BEGIN:VTIMEZONE',
+        'TZID:Europe/Madrid',
+        'BEGIN:STANDARD',
+        'DTSTART:19701025T030000',
+        'TZOFFSETFROM:+0200',
+        'TZOFFSETTO:+0100',
+        'TZNAME:CET',
+        'END:STANDARD',
+        'BEGIN:DAYLIGHT',
+        'DTSTART:19700329T020000',
+        'TZOFFSETFROM:+0100',
+        'TZOFFSETTO:+0200',
+        'TZNAME:CEST',
+        'END:DAYLIGHT',
+        'END:VTIMEZONE'
+      ];
+
+      dayObj.stops.forEach((s, idx) => {
+        const { sh, sm, eh, em } = parsePlannerStopTimes(s.time);
+        const dtStart = `${dateCompact}T${pad(sh)}${pad(sm)}00`;
+        const dtEnd = `${dateCompact}T${pad(eh)}${pad(em)}00`;
+        const location = (s.parkingMaps || s.maps || '').trim();
+        const descParts = [s.detail || ''];
+        if (s.parking) descParts.push(`Parking: ${s.parking}`);
+        if (s.phone) descParts.push(`Tel: ${s.phone}`);
+        lines.push('BEGIN:VEVENT');
+        lines.push(`UID:${tripId}-d${dayNum}-${s.id || idx}@viajes-familiares`);
+        lines.push(`DTSTAMP:${stamp}`);
+        lines.push(`DTSTART;TZID=Europe/Madrid:${dtStart}`);
+        lines.push(`DTEND;TZID=Europe/Madrid:${dtEnd}`);
+        lines.push(`SUMMARY:${escapePlannerIcsText(s.title)}`);
+        if (location) lines.push(`LOCATION:${escapePlannerIcsText(location)}`);
+        lines.push(`DESCRIPTION:${escapePlannerIcsText(descParts.join('\n'))}`);
+        lines.push('END:VEVENT');
+      });
+
+      lines.push('END:VCALENDAR');
+      const blob = new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `ruta_${tripId}_dia${dayNum}.ics`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+
+      if (btnEl) {
+        const orig = btnEl.innerHTML;
+        btnEl.innerHTML = '✅ .ics listo · Ábrelo en Google Calendar';
+        setTimeout(() => { btnEl.innerHTML = orig; }, 3500);
+      }
+    }
+
+    function buildCarSyncPanelHTML(tripId, meta, currentDayObj, checkedMap) {
+      const carStops = getPlannerDayCarStops(currentDayObj, checkedMap);
+      if (!carStops.length) return '';
+      const isDriving = /volvo|coche|suv/i.test(meta.transport || '') || tripId === 'cantabria';
+      const pendingStops = carStops.filter(s => !s.isDone);
+      const routeStops = pendingStops.length ? pendingStops : carStops;
+      const isPartial = pendingStops.length > 0 && pendingStops.length < carStops.length;
+      const multiRouteUrl = buildGoogleMapsMultiStopUrl(routeStops, isDriving);
+
+      const routeBtnLabel = isPartial
+        ? `🗺️ Ruta restante en Google Maps (${routeStops.length} paradas)`
+        : `🗺️ Ruta completa en Google Maps (${routeStops.length} paradas)`;
+
+      const pillsHTML = carStops.map((st, idx) => {
+        const searchUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(st.query)}`;
+        return `<a class="car-sync-stop-pill ${st.isDone ? 'is-done-pill' : ''}" href="${searchUrl}" target="_blank" rel="noopener noreferrer" title="Abrir en Google Maps para Guardar o Enviar al coche">
+          <span class="car-sync-stop-num">${st.isDone ? '✓' : (idx + 1)}</span>
+          <span>${plannerEscapeHtml(st.label)}</span>
+        </a>`;
+      }).join('');
+
+      return `
+        <div class="car-sync-panel" id="car-sync-panel-${tripId}-d${currentDayObj.day}">
+          <div class="car-sync-top">
+            <div>
+              <div class="car-sync-title">🚗 Enviar destinos de ${plannerEscapeHtml(currentDayObj.shortLabel)} al coche (Cuenta Google)</div>
+              <div class="car-sync-hint">Abre en Google Maps con la <strong>misma cuenta del coche</strong> y pulsa <strong>«Enviar al coche»</strong> o <strong>«Guardar»</strong> (te salen solos en pantalla).</div>
+            </div>
+          </div>
+          <div class="car-sync-actions">
+            <a class="btn-car-route" href="${multiRouteUrl}" target="_blank" rel="noopener noreferrer">${routeBtnLabel}</a>
+            <button type="button" class="btn-car-ics" onclick="downloadPlannerDayICS('${tripId}', ${currentDayObj.day}, this)">📅 Pasar a Google Calendar (.ics)</button>
+          </div>
+          <div class="car-sync-stops-label">🅿️ O toca cada parking suelto para guardarlo en tu cuenta Google (Recientes / Favoritos del coche):</div>
+          <div class="car-sync-stops-strip">${pillsHTML}</div>
+        </div>`;
+    }
+
     function buildTripChecklistHTML(tripId) {
       const meta = PLANNER_TRIPS_CATALOG.find(t => t.id === tripId) || { id: tripId, flag: '🧭', name: tripId, dates: '', base: '', status: 'proposal', transport: '' };
       const { days, state, total: totalAll, done: doneAll, pct: pctAll, activeDayObj: currentDayObj } = getTripProgressStats(tripId);
@@ -29347,6 +29659,8 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
         ? `<span class="live-route-badge">✅ VIAJE ACEPTADO · EN RUTA</span>`
         : `<span class="live-route-badge" style="background:#334155;">📋 CHECKLIST DEL VIAJE</span>`;
 
+      const carSyncHTML = buildCarSyncPanelHTML(tripId, meta, currentDayObj, state.checked);
+
       return `
         <div class="live-route-card" id="planner-active-stage">
           <div class="live-route-header">
@@ -29374,6 +29688,7 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
             <strong>${plannerEscapeHtml(currentDayObj.fullTitle)}</strong>
             <span>🧭 ${plannerEscapeHtml(currentDayObj.km)} · <strong>${dayDoneCount}/${dayTotalCount}</strong> hechas</span>
           </div>
+          ${carSyncHTML}
           <div class="live-stops-list">${stopsHTML}</div>
           <div class="live-route-footer">
             <div style="display:flex; flex-wrap:wrap; gap:6px;">

@@ -2368,4 +2368,19 @@ DETALLE DE LAS MEJORAS APLICADAS:
   3. **Pastillas numeradas de cada parking único del día:** 1 toque desde la app para abrir cada parking en Google Maps y pulsar *Guardar / Enviar al coche* (sincronizado con Recientes/Favoritos del Volvo XC60).
 - Validado con `node --check` y Playwright móvil (390px, 0 errores JS, 0px desbordamiento, descarga `.ics` verificada con 9 `VEVENT`s y ruta restante dinámica verificada).
 
+### [2026-12-11 14:10] - CANTABRIA (5–8 DIC 2026) - REGISTRO DE 4 NUEVOS GASTOS REALES DE ADRIÁN (+530,06 € · TOTAL 671,36 €)
+- **Nuevos Cargos Verificados en Extracto Visa de Adrián (Pareja 1):**
+  1. `04/12/2026` · **Family energy azuqu** (Combustible salida Volvo XC60): **`70,62 €`** *(50%: `35,31 €`)*
+  2. `07/12/2026` · **Apartamentos cantab** (Resto alojamiento Casa de Postas): **`243,90 €`** *(50%: `121,95 €`)*
+  3. `09/12/2026` · **Parque naturaleza c** (Entradas Cabárceno): **`178,00 €`** *(50%: `89,00 €`)*
+  4. `09/12/2026` · **Plenergy us 0462 ca** (Combustible vuelta Volvo XC60): **`37,54 €`** *(50%: `18,77 €`)*
+  * **Subtotal añadido:** **`530,06 €`**.
+- **Desglose Acumulado Real de Adrián (5 Pagos = `671,36 €`):**
+  * 🏡 **Alojamiento (Casa de Postas · 100% saldado):** `141,30 €` (06/11) + `243,90 €` (07/12) = **`385,20 €`** *(50%: `192,60 €`)*
+  * 🎟️ **Entradas (Cabárceno):** **`178,00 €`** *(50%: `89,00 €`)*
+  * 🚗 **Combustible (Volvo XC60):** `70,62 €` + `37,54 €` = **`108,16 €`** *(50%: `54,08 €`)*
+  * **Balance provisional 50/50:** **`335,68 €` / pareja** (Pareja 2 debe `335,68 €` a Adrián antes de cruzar gastos pagados por Pareja 2).
+- Actualizados `#ct-paid-expenses-panel`, tabla de presupuesto, `#pinned-card-casa-postas`, portada y `updateCtActivityCalc()` en `index.html`. Validado con `node --check` y Playwright móvil (0 errores JS, 0px desbordamiento).
+
+
 

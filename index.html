@@ -18350,7 +18350,7 @@
           <td style="padding: 9px 12px; text-align: right; font-weight: 800; color: #059669; white-space: nowrap;">178,00 €</td>
           <td style="padding: 9px 12px; text-align: right; font-weight: 700; color: #0369A1; white-space: nowrap;">89,00 €</td>
         </tr>
-        <tr style="border-bottom: 1px solid #CBD5E1;">
+        <tr style="border-bottom: 1px solid #F1F5F9;">
           <td style="padding: 9px 12px; font-weight: 700; color: #0F172A; white-space: nowrap;">09/12/2026</td>
           <td style="padding: 9px 12px; color: #334155;"><strong>Plenergy us 0462 ca</strong> — Repostaje gasolina vuelta Volvo XC60</td>
           <td style="padding: 9px 12px; white-space: nowrap;">🚗 Combustible</td>
@@ -18358,17 +18358,25 @@
           <td style="padding: 9px 12px; text-align: right; font-weight: 800; color: #059669; white-space: nowrap;">37,54 €</td>
           <td style="padding: 9px 12px; text-align: right; font-weight: 700; color: #0369A1; white-space: nowrap;">18,77 €</td>
         </tr>
+        <tr style="border-bottom: 1px solid #CBD5E1; background: #FFFBEB;">
+          <td style="padding: 9px 12px; font-weight: 700; color: #0F172A; white-space: nowrap;">05–08/12</td>
+          <td style="padding: 9px 12px; color: #334155;"><strong>Gastos pagados por Pareja 2</strong> (comidas, compras, entradas y resto del viaje)</td>
+          <td style="padding: 9px 12px; white-space: nowrap;">🍽️ Varios viaje</td>
+          <td style="padding: 9px 12px; white-space: nowrap;"><span style="background:#FEF3C7; color:#92400E; font-weight:700; padding:2px 8px; border-radius:6px;">💳 Pareja 2 (P2)</span></td>
+          <td style="padding: 9px 12px; text-align: right; font-weight: 800; color: #B45309; white-space: nowrap;">630,00 €</td>
+          <td style="padding: 9px 12px; text-align: right; font-weight: 700; color: #0369A1; white-space: nowrap;">315,00 €</td>
+        </tr>
         <tr style="background: #ECFDF5; font-weight: 900;">
-          <td colspan="4" style="padding: 11px 12px; color: #064E3B;">TOTAL REAL PAGADO POR ADRIÁN (5 CARGOS VISA)</td>
-          <td style="padding: 11px 12px; text-align: right; color: #047857; font-size: 0.96rem; white-space: nowrap;">671,36 €</td>
-          <td style="padding: 11px 12px; text-align: right; color: #0369A1; font-size: 0.96rem; white-space: nowrap;">335,68 €</td>
+          <td colspan="4" style="padding: 11px 12px; color: #064E3B;">TOTAL REAL VIAJE (ADRIÁN 671,36 € + PAREJA 2 630,00 €)</td>
+          <td style="padding: 11px 12px; text-align: right; color: #047857; font-size: 0.96rem; white-space: nowrap;">1.301,36 €</td>
+          <td style="padding: 11px 12px; text-align: right; color: #0369A1; font-size: 0.96rem; white-space: nowrap;">650,68 €</td>
         </tr>
       </tbody>
     </table>
   </div>
   <div id="ct-couple-split-note" style="margin-top: 10px; font-size: 0.84rem; color: #065F46; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
-    <span>👉 <strong>Balance provisional (5 pagos de Adrián = 671,36 €):</strong> Pareja 2 debe <strong>335,68 €</strong> a Pareja 1 (Adrián) <em>antes de descontar gastos pagados por Pareja 2</em>.</span>
-    <span>✅ <strong>Alojamiento 100% pagado:</strong> <strong>385,20 €</strong> (0,00 € pendiente).</span>
+    <span>💸 <strong>LIQUIDACIÓN DEFINITIVA (Total 1.301,36 € · 650,68 €/pareja):</strong> Pareja 2 debe hacer un Bizum de <strong>20,68 €</strong> a Adrián (Pareja 1).</span>
+    <span>✅ <strong>Adrián: 671,36 €</strong> · <strong>Pareja 2: 630,00 €</strong> (diferencia 41,36 € ÷ 2).</span>
   </div>
 </div>
 </section>
@@ -26010,13 +26018,12 @@ Ya lo tenéis libre sin consumir vacaciones. Marcando los días laborables anter
       }
       const elPendingDesc = document.getElementById('ct-table-pending-desc');
       if (elPendingDesc && isCasaPostas) {
-        elPendingDesc.innerHTML = `Alojamiento, Cabárceno y gasolina ya registrados (<strong>671,36 €</strong>). Solo faltan por cruzar comidas, parkings o gastos de Pareja 2.`;
+        elPendingDesc.innerHTML = `Cuentas cerradas: <strong>Adrián 671,36 €</strong> + <strong>Pareja 2 630,00 €</strong> = <strong>1.301,36 €</strong> (650,68 €/pareja).`;
       }
       const elSplitNote = document.getElementById('ct-couple-split-note');
       if (elSplitNote) {
-        const halfPaid = (paidTotal / 2).toFixed(2).replace('.', ',');
         if (ctAdults === 4) {
-          elSplitNote.innerHTML = `<span>👉 <strong>Balance provisional (5 pagos de Adrián = 671,36 €):</strong> Pareja 2 debe <strong>${halfPaid} €</strong> a Pareja 1 (Adrián) <em>antes de descontar gastos pagados por Pareja 2</em>.</span><span>✅ <strong>Alojamiento 100% pagado:</strong> <strong>385,20 €</strong> (0,00 € pendiente).</span>`;
+          elSplitNote.innerHTML = `<span>💸 <strong>LIQUIDACIÓN DEFINITIVA (Total 1.301,36 € · 650,68 €/pareja):</strong> Pareja 2 debe hacer un Bizum de <strong>20,68 €</strong> a Adrián (Pareja 1).</span><span>✅ <strong>Adrián: 671,36 €</strong> · <strong>Pareja 2: 630,00 €</strong> (diferencia 41,36 € ÷ 2).</span>`;
         } else {
           elSplitNote.innerHTML = `<span>👉 <strong>Total real pagado por Adrián (5 cargos):</strong> <strong>671,36 €</strong>.</span><span>✅ <strong>Alojamiento 100% pagado:</strong> <strong>385,20 €</strong>.</span>`;
         }

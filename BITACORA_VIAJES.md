@@ -2382,5 +2382,12 @@ DETALLE DE LAS MEJORAS APLICADAS:
   * **Balance provisional 50/50:** **`335,68 €` / pareja** (Pareja 2 debe `335,68 €` a Adrián antes de cruzar gastos pagados por Pareja 2).
 - Actualizados `#ct-paid-expenses-panel`, tabla de presupuesto, `#pinned-card-casa-postas`, portada y `updateCtActivityCalc()` en `index.html`. Validado con `node --check` y Playwright móvil (0 errores JS, 0px desbordamiento).
 
+### [2026-12-11 14:18] - CANTABRIA (5–8 DIC 2026) - LIQUIDACIÓN FINAL 50/50 ENTRE PAREJAS (BIZUM 20,68 €)
+- **Pareja 1 (Adrián):** **`671,36 €`** (Alojamiento `385,20 €` + Cabárceno `178,00 €` + Combustible `108,16 €`).
+- **Pareja 2 (otra pareja):** **`630,00 €`** (total comunicado por Adrián).
+- **Coste Total Real del Viaje:** **`1.301,36 €`** ➔ **`650,68 €` por pareja**.
+- **Liquidación Exacta:** Diferencia total `41,36 €` ➔ **Pareja 2 debe enviar un Bizum de `20,68 €` a Adrián** para quedar a cero (`650,68 €` cada pareja).
+
+
 
 
